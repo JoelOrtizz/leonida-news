@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-11-28T16:18:55Z",
+  "actualizado": "2026-11-28T22:32:53Z",
   "elementos": [
+    {
+      "id": "ac43df077b5c",
+      "fecha": "2026-11-28T22:09:01Z",
+      "titulo": "GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-estaria-a-puertas-top-10-videojuegos-vendidos-historia-apenas-semana-mercado",
+      "spoiler": false
+    },
+    {
+      "id": "94e645e60ed9",
+      "fecha": "2026-11-28T18:30:24Z",
+      "titulo": "Rockstar confirma por qué no incluyó una parodia de Disney World en GTA 6. Había un buen motivo para ello",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-confirma-que-no-incluyo-parodia-disney-world-gta-6-habia-buen-motivo-para-ello",
+      "spoiler": false
+    },
     {
       "id": "2c342354bc50",
       "fecha": "2026-11-28T16:00:29Z",
@@ -2375,30 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/los-aciertos-errores-las-nominaciones-the-game-awards-2026-gta-6-crimson-desert-onimusha-goty-espanol_7062534_3.html",
-      "spoiler": false
-    },
-    {
-      "id": "91f1867955c7",
-      "fecha": "2026-11-21T20:04:00Z",
-      "titulo": "Rockstar ha encontrado otra forma de ganar dinero con GTA 6, y puede que a algunos jugadores no les haga mucha gracia",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-ha-encontrado-otra-forma-ganar-dinero-gta-6-puede-que-a-algunos-jugadores-no-les-haga-mucha-gracia",
-      "spoiler": false
-    },
-    {
-      "id": "38aeb593fb15",
-      "fecha": "2026-11-21T18:00:00Z",
-      "titulo": "10 juegos triple A de PS4 y PS5 a partir de 5,99 euros que son la alternativa para los que no tienen, o no quieren, gastarse los 80 euros que cuesta GTA 6",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/10-juegos-triple-ps4-ps5-partir-5-99-euros-que-son-alternativa-para-los-que-no-tienen-no-quieren-gastarse-los-80-euros-que-cuesta-gta-6_7064017_0.html",
       "spoiler": false
     }
   ]
