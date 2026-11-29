@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-11-29T16:25:44Z",
+  "actualizado": "2026-11-29T22:47:55Z",
   "elementos": [
+    {
+      "id": "db33e25495e0",
+      "fecha": "2026-11-29T18:51:56Z",
+      "titulo": "No todo sería GTA Online. El futuro de GTA 6 podría traer buenas noticias para los fans del modo historia",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/no-todo-seria-gta-online-futuro-gta-6-podria-traer-buenas-noticias-para-fans-modo-historia",
+      "spoiler": false
+    },
     {
       "id": "4c49c804c1d7",
       "fecha": "2026-11-29T16:18:45Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/que-jason-callado-reservado-gta-6-rockstar-ha-explicado-que-pelicula-1972-inspiro-su-personalidad",
-      "spoiler": false
-    },
-    {
-      "id": "606e8a3802b0",
-      "fecha": "2026-11-22T17:46:23Z",
-      "titulo": "La nominación a GOTY de GTA VI ha confundido a muchos jugadores. La mayoría de lectores de 3DJuegos creen que Geoff Keighley pudo haberlo hecho mejor",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/nominacion-a-goty-gta-vi-no-ha-gustado-a-muchos-jugadores-mayoria-lectores-3djuegos-creen-que-geoff-keighley-pudo-haberlo-hecho-mejor",
       "spoiler": false
     }
   ]
