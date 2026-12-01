@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-11-30T20:25:48Z",
+  "actualizado": "2026-12-01T07:09:48Z",
   "elementos": [
+    {
+      "id": "f7fec1fd4bc7",
+      "fecha": "2026-11-30T21:32:58Z",
+      "titulo": "Todas las aplicaciones del móvil en GTA 6",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/todas-aplicaciones-movil-gta-6",
+      "spoiler": false
+    },
+    {
+      "id": "eda8e7be1c88",
+      "fecha": "2026-11-30T21:30:55Z",
+      "titulo": "Cómo activar la ayuda de tiro en GTA 6",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/como-activar-ayuda-tiro-gta-6",
+      "spoiler": false
+    },
     {
       "id": "cc574a790417",
       "fecha": "2026-11-30T19:14:31Z",
@@ -2375,30 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026327023/gta-6-tiene-bromas-dentro-del-juego-que-hacen-referencia-a-los-dos-retrasos-que-sufrio-antes-de-su-lanzamiento/",
-      "spoiler": false
-    },
-    {
-      "id": "e2a1a4a8daad",
-      "fecha": "2026-11-23T11:41:00Z",
-      "titulo": "GTA 6 recibe hoy una nueva actualización y ya sabemos lo que ocupa en PS5",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026327022/gta-6-recibe-hoy-una-nueva-actualizacion-y-ya-sabemos-lo-que-ocupa-en-ps5/",
-      "spoiler": false
-    },
-    {
-      "id": "66e3dcadf057",
-      "fecha": "2026-11-23T11:30:27Z",
-      "titulo": "Hay una razón por la que Rockstar no te deja ponerle los cuernos a Lucía o a Jason en GTA 6",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235849/hay-una-razon-por-la-que-rockstar-no-te-deja-ponerle-los-cuernos-a-lucia-o-a-jason-en-gta-6",
       "spoiler": false
     }
   ]
