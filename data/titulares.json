@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-02T14:00:40Z",
+  "actualizado": "2026-12-02T17:44:39Z",
   "elementos": [
+    {
+      "id": "ce9a86831523",
+      "fecha": "2026-12-02T17:25:00Z",
+      "titulo": "GTA 6 se puede completar sin matar a nadie y ya hay un jugador que lo ha conseguido",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026336035/gta-6-se-puede-completar-sin-matar-a-nadie-y-ya-hay-un-jugador-que-lo-ha-conseguido/",
+      "spoiler": false
+    },
+    {
+      "id": "4428642a958c",
+      "fecha": "2026-12-02T16:45:00Z",
+      "titulo": "Un exatracador de bancos critica los errores que GTA 6 comete con los robos de Jason y Lucía, y los 20 años que pasó en la cárcel le avalan: ''la forma de pensar es muy diferente''",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/un-exatracador-bancos-critica-los-errores-que-gta-6-comete-con-los-robos-jason-lucia-los-20-anos-que-paso-carcel-le-avalan-forma-pensar-es-muy-diferente_7068842_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "f14805df43b0",
+      "fecha": "2026-12-02T15:34:00Z",
+      "titulo": "GTA 6 afectó a Steam: habrían descendido los ingresos en el mes respecto a noviembre de 2025",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026336028/gta-6-afecto-a-steam-habrian-descendido-los-ingresos-en-el-mes-respecto-a-noviembre-de-2025/",
+      "spoiler": false
+    },
+    {
+      "id": "19dd850ce4e0",
+      "fecha": "2026-12-02T14:31:37Z",
+      "titulo": "Un jugador de GTA 6 ha recreado una carrera Ironman por Leonida y Vice City y hasta en eso el juego es realista",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/un-jugador-gta-6-ha-recreado-una-carrera-ironman-por-leonida-vice-city-hasta-eso-juego-es-realista_7068761_0.html",
+      "spoiler": false
+    },
     {
       "id": "e0aa46d9db86",
       "fecha": "2026-12-02T13:16:20Z",
@@ -2352,54 +2400,6 @@
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-camisa-tommy-vercetti-su-moto-gta-6-con-una-las-misiones-secundarias-mas-locas-juego_7064812_0.html",
       "spoiler": true
-    },
-    {
-      "id": "f473489f8936",
-      "fecha": "2026-11-24T09:55:00Z",
-      "titulo": "Jordi Wild tiene claro que GTA 6 no es woke y explica qué le ha convencido de la nueva entrega de Rockstar",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/streamers/noticias/jordi-wild-tiene-claro-que-gta-6-no-woke-explica-que-le-ha-convencido-nueva-entrega-rockstar",
-      "spoiler": false
-    },
-    {
-      "id": "4f5f09ba4df1",
-      "fecha": "2026-11-24T09:39:00Z",
-      "titulo": "GTA 6 mete miedo a CD Projekt y un director creativo bromea: 'Se cancela Cyberpunk 2'",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026328015/gta-6-mete-miedo-a-cd-projekt-y-un-director-creativo-bromea-se-cancela-cyberpunk-2/",
-      "spoiler": false
-    },
-    {
-      "id": "abad9a72d8c4",
-      "fecha": "2026-11-24T09:30:26Z",
-      "titulo": "Un youtuber descubre un secreto alucinante en GTA 6 y descifra el código en solo tres días para desvelar una sorpresa genial",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235882/un-youtuber-descubre-un-secreto-alucinante-en-gta-6-y-descifra-el-codigo-en-solo-tres-dias-para-desv",
-      "spoiler": false
-    },
-    {
-      "id": "e0d987430602",
-      "fecha": "2026-11-24T09:08:22Z",
-      "titulo": "La actriz de Mandy en GTA 6, Lexi Shoaibi, se ve envuelta en una polémica por sus antiguos mensajes sobre los hombres, y algunos piden el reembolso del juego",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/actriz-mandy-gta-6-lexi-shoaibi-se-ve-envuelta-una-polemica-por-sus-antiguos-mensajes-sobre-los-hombres-algunos-piden-reembolso-juego_7064938_0.html",
-      "spoiler": false
     }
   ]
 }
