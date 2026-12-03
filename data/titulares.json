@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-03T18:22:53Z",
+  "actualizado": "2026-12-03T21:43:14Z",
   "elementos": [
+    {
+      "id": "fe2a4ae592a3",
+      "fecha": "2026-12-03T19:26:19Z",
+      "titulo": "Si la banda sonora de GTA 6 es espectacular, se debe al pastizal que Rockstar ha gastado en ella, cercano a los 16 millones de dólares",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/si-banda-sonora-gta-6-es-espectacular-se-debe-pastizal-que-rockstar-ha-gastado-ella-cercano-los-16-millones-dolares_7069515_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "65b2a622e611",
+      "fecha": "2026-12-03T19:00:26Z",
+      "titulo": "¿Es el dinero realmente un problema en GTA 6? Puede que los fans estén cometiendo un error",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236187/es-el-dinero-realmente-un-problema-en-gta-6-puede-que-los-fans-esten-cometiendo-un-error",
+      "spoiler": false
+    },
     {
       "id": "fedd8ab9a810",
       "fecha": "2026-12-03T17:17:56Z",
@@ -2375,30 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.eurogamer.es/ventas-espana-gta-6-se-estrena-con-mas-de-320000-unidades-de-la-edicion-fisica-casi-el-97-vendidas-en-ps5",
-      "spoiler": false
-    },
-    {
-      "id": "7d98ad2ab79c",
-      "fecha": "2026-11-25T09:06:00Z",
-      "titulo": "CD Projekt compara el salto que habrá entre The Witcher 3 y 4 con el que hay de GTA 5 a GTA 6",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026329011/cd-projekt-compara-el-salto-que-habra-entre-the-witcher-3-y-4-con-el-que-hay-de-gta-5-a-gta-6/",
-      "spoiler": false
-    },
-    {
-      "id": "c1c39ffbdd2e",
-      "fecha": "2026-11-25T08:30:31Z",
-      "titulo": "Todavía estamos con el atracón de GTA 6 y ya asoman novedades sobre el futuro de Red Dead Redemption",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/red-dead-redemption-2/235934/todavia-estamos-con-el-atracon-de-gta-6-y-ya-asoman-novedades-sobre-el-futuro-de-red-dead-redemption",
       "spoiler": false
     }
   ]
