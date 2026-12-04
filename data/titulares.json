@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-04T16:11:57Z",
+  "actualizado": "2026-12-04T23:26:21Z",
   "elementos": [
+    {
+      "id": "31a3605c4004",
+      "fecha": "2026-12-04T20:00:23Z",
+      "titulo": "El final de GTA 6, explicado",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236088/el-final-de-gta-6-explicado",
+      "spoiler": false
+    },
+    {
+      "id": "9235ebca8c7f",
+      "fecha": "2026-12-04T19:06:32Z",
+      "titulo": "Marvel's Iron Man se anota otro tanto a su favor: tendrá edición física con disco, no un código a lo GTA 6",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/marvel-s-iron-man-se-anota-otro-tanto-su-favor-tendra-edicion-fisica-con-disco-no-un-codigo-gta-6_7070044_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "dec73df497b4",
+      "fecha": "2026-12-04T18:19:03Z",
+      "titulo": "Uno de los minijuegos de GTA 6 esconde un mapa ultradetallado, que sugiere un posible DLC de Liberty City",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/uno-los-minijuegos-gta-6-esconde-un-mapa-ultradetallado-que-sugiere-un-posible-dlc-liberty-city_7070031_0.html",
+      "spoiler": false
+    },
     {
       "id": "3ce9fd1bd505",
       "fecha": "2026-12-04T16:00:32Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/como-resolver-caso-asesino-serie-gta-6-los-turistas-desaparecidos_7065394_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "bfad2b850694",
-      "fecha": "2026-11-25T16:00:00Z",
-      "titulo": "Cómo realizar un sacrificio humano en GTA 6 y enfrentarse al mismísimo Satán, dos de las misiones secretas más lúgubres del juego",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-realizar-un-sacrificio-humano-gta-6-enfrentarse-mismisimo-satan-dos-las-misiones-secretas-mas-lugubres-juego_7065378_0.html",
-      "spoiler": true
-    },
-    {
-      "id": "810af26ab3c6",
-      "fecha": "2026-11-25T14:30:32Z",
-      "titulo": "¿Deberías confiar en Halifax en GTA 6?",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235922/deberias-confiar-en-halifax-en-gta-6",
-      "spoiler": false
-    },
-    {
-      "id": "cc372e0751d9",
-      "fecha": "2026-11-25T14:00:40Z",
-      "titulo": "Los vehículos en GTA 6",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235931/los-vehiculos-en-gta-6",
       "spoiler": false
     }
   ]
