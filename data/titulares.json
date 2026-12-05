@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-12-04T23:26:21Z",
+  "actualizado": "2026-12-05T16:29:15Z",
   "elementos": [
+    {
+      "id": "0acfd6f3cdb4",
+      "fecha": "2026-12-05T15:30:00Z",
+      "titulo": "Rockstar dona los archivos de desarrollo de GTA 6 a la Biblioteca Nacional de Francia, para que se conserven y estudien",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/rockstar-dona-los-archivos-desarrollo-gta-6-biblioteca-nacional-francia-para-que-se-conserven-estudien_7070152_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "1cdcffcbdd16",
+      "fecha": "2026-12-05T12:00:00Z",
+      "titulo": "Los 7 trucos y mecánicas secretas de GTA 6 que no estás utilizando y que sacan el máximo partido al juego",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/los-7-trucos-mecanicas-secretas-gta-6-que-no-estas-utilizando-que-sacan-maximo-partido-juego_7069537_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "2c468f463616",
+      "fecha": "2026-12-05T11:45:00Z",
+      "titulo": "El nivel enfermizo de detalle de GTA 6: Rockstar ha hecho 3 animaciones distintas para interactuar con cada objeto",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026339010/el-nivel-enfermizo-de-detalle-de-gta-6-rockstar-ha-hecho-3-animaciones-distintas-para-interactuar-con-cada-objeto/",
+      "spoiler": false
+    },
+    {
+      "id": "d020392fe79e",
+      "fecha": "2026-12-05T10:00:00Z",
+      "titulo": "Cómo encontrar las cuevas submarinas de GTA 6: localización de uno de los mayores secretos del juego",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-encontrar-las-cuevas-submarinas-gta-6-localizacion-uno-los-mayores-secretos-juego_7069497_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "4900c0e42d39",
+      "fecha": "2026-12-05T08:45:00Z",
+      "titulo": "La comunidad de GTA 6 tiene una gran queja con los pisos francos: '¿Por qué no incluyeron esta opción?'",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026339002/la-comunidad-de-gta-6-tiene-una-gran-queja-con-los-pisos-francos-por-que-no-incluyeron-esta-opcion/",
+      "spoiler": false
+    },
     {
       "id": "31a3605c4004",
       "fecha": "2026-12-04T20:00:23Z",
@@ -2339,66 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/rockstar-mueve-ficha-ante-los-planes-piratear-gta-6-tumba-uno-los-ports-que-estan-siendo-recompilados-para-pc_7065838_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "5d7e6caa59d3",
-      "fecha": "2026-11-25T17:02:00Z",
-      "titulo": "Acosan a una de las guionistas de GTA 6 con mensajes misóginos hasta obligarla a cerrar sus redes sociales",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026329038/acosan-a-una-de-las-guionistas-de-gta-6-con-mensajes-misoginos-hasta-obligarla-a-cerrar-sus-redes-sociales/",
-      "spoiler": false
-    },
-    {
-      "id": "4484c9b4252d",
-      "fecha": "2026-11-25T17:00:00Z",
-      "titulo": "Rayman Legends Retold no teme a GTA 6 y espera atraer a los jugadores cuando se cansen del juego de Rockstar",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026329037/rayman-legends-retold-no-teme-a-gta-6-y-espera-atraer-a-los-jugadores-cuando-se-cansen-del-juego-de-rockstar/",
-      "spoiler": false
-    },
-    {
-      "id": "9d13a5f37515",
-      "fecha": "2026-11-25T16:24:00Z",
-      "titulo": "Jugadores de GTA 6 se niegan a avanzar del primer capítulo porque es demasiado inmersivo: 'Llevo 41 horas'",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026329035/jugadores-de-gta-6-se-niegan-a-avanzar-del-primer-capitulo-porque-es-demasiado-inmersivo-llevo-41-horas/",
-      "spoiler": false
-    },
-    {
-      "id": "17b87c5b1387",
-      "fecha": "2026-11-25T16:16:21Z",
-      "titulo": "\"Creemos que será comparable\". Los creadores de The Witcher creen que la saga dará un salto similar al de GTA 6 en su próxima entrega",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/the-witcher-4/noticias/creemos-que-sera-comparable-creadores-the-witcher-creen-que-saga-dara-salto-similar-al-gta-6-su-proxima-entrega",
-      "spoiler": false
-    },
-    {
-      "id": "15251155b13e",
-      "fecha": "2026-11-25T16:00:00Z",
-      "titulo": "Cómo resolver el caso del asesino en serie de GTA 6 y los turistas desaparecidos",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-resolver-caso-asesino-serie-gta-6-los-turistas-desaparecidos_7065394_0.html",
       "spoiler": false
     }
   ]
