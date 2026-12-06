@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-06T16:29:43Z",
+  "actualizado": "2026-12-06T22:51:31Z",
   "elementos": [
+    {
+      "id": "cf90cf3f53c9",
+      "fecha": "2026-12-06T20:08:59Z",
+      "titulo": "GTA 6, un juego protagonizado por delincuentes, ha dado un respiro a la policía en una ciudad de Estados Unidos: \"Es tremendamente sospechoso\"",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-juego-protagonizado-delincuentes-ha-dado-respiro-a-policia-ciudad-estados-unidos-tremendamente-sospechoso",
+      "spoiler": false
+    },
+    {
+      "id": "6578ded8c5a2",
+      "fecha": "2026-12-06T18:01:21Z",
+      "titulo": "Dónde encontrar el hotel encantado de GTA 6, y activar una referencia especial de Silent Hill",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236225/donde-encontrar-el-hotel-encantado-de-gta-6-y-activar-una-referencia-especial-de-silent-hill",
+      "spoiler": false
+    },
     {
       "id": "2644c2743f6b",
       "fecha": "2026-12-06T16:01:12Z",
@@ -2375,30 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026330010/pedro-sanchez-sobre-gta-6-no-da-un-poco-de-miedo-eso-de-que-puedas-hacer-lo-que-quieras/",
-      "spoiler": false
-    },
-    {
-      "id": "4c86b82675a3",
-      "fecha": "2026-11-26T09:00:52Z",
-      "titulo": "GTA 6 no te permite rejugar las misiones, y Rockstar afirma que hay una buena razón para ello",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235969/gta-6-no-te-permite-rejugar-las-misiones-y-rockstar-afirma-que-hay-una-buena-razon-para-ello",
-      "spoiler": true
-    },
-    {
-      "id": "aabde35fb5a7",
-      "fecha": "2026-11-26T08:00:26Z",
-      "titulo": "Rockstar explica por qué ha añadido consecuencias a la violencia y los delitos de GTA 6",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235975/rockstar-explica-por-que-ha-anadido-consecuencias-a-la-violencia-y-los-delitos-de-gta-6",
       "spoiler": false
     }
   ]
