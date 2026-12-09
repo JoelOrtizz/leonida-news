@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-08T19:39:16Z",
+  "actualizado": "2026-12-09T01:59:57Z",
   "elementos": [
+    {
+      "id": "7fcaed3fca3b",
+      "fecha": "2026-12-08T20:25:00Z",
+      "titulo": "XBOX acaba de eliminar otra barrera para jugar a GTA 6. Ya no necesitas una consola",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/xbox-acaba-eliminar-otra-barrera-para-jugar-a-gta-6-no-necesitas-consola",
+      "spoiler": false
+    },
+    {
+      "id": "e0ba97a32447",
+      "fecha": "2026-12-08T20:08:25Z",
+      "titulo": "Ya puedes jugar a GTA 6 a través de tu televisor, sin necesidad de consola y a través del servicio Xbox Cloud Gaming",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/ya-puedes-jugar-gta-6-traves-tu-televisor-sin-necesidad-consola-traves-servicio-xbox-cloud-gaming_7070903_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "3c1e71fb3859",
+      "fecha": "2026-12-08T18:45:00Z",
+      "titulo": "Una desarrolladora se inspira en GTA 6 para crear una app como la que Lucía usa para mandarle recados a Jason, y tú también puedes usarla",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/una-desarrolladora-se-inspira-gta-6-para-crear-una-app-como-que-lucia-usa-para-mandarle-recados-jason-tu-tambien-puedes-usarla_7070886_0.html",
+      "spoiler": false
+    },
     {
       "id": "9f6d71300792",
       "fecha": "2026-12-08T18:29:13Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/desarrolladores-gta-6-han-decidido-su-futuro-resultado-muy-diferente-a-que-muchos-imaginaban-rockstar-dice-no-al-sindicato",
-      "spoiler": false
-    },
-    {
-      "id": "88e071c67599",
-      "fecha": "2026-11-26T16:00:00Z",
-      "titulo": "Cómo jugar con Lucía en topless en GTA 6 con este glitch que funciona con la última actualización",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-jugar-con-lucia-topless-gta-6-con-este-glitch-que-funciona-con-ultima-actualizacion_7066293_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "8216c4e41745",
-      "fecha": "2026-11-26T15:32:00Z",
-      "titulo": "Confirmado: la edición 'física' sin disco de GTA 6 ha sido un rotundo éxito en España, Reino Unido y Francia",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026330025/confirmado-la-edicion-fisica-sin-disco-de-gta-6-ha-sido-un-rotundo-exito-en-espana-reino-unido-y-francia/",
-      "spoiler": false
-    },
-    {
-      "id": "8027d19d1518",
-      "fecha": "2026-11-26T15:16:00Z",
-      "titulo": "Requisitos para conseguir el 100% en Grand Theft Auto 6",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/requisitos-para-conseguir-100-grand-theft-auto-6",
       "spoiler": false
     }
   ]
