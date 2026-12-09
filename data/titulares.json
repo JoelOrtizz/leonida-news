@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-09T01:59:57Z",
+  "actualizado": "2026-12-09T06:59:34Z",
   "elementos": [
+    {
+      "id": "8f630e53be7b",
+      "fecha": "2026-12-09T06:30:21Z",
+      "titulo": "GTA 6 recibe una nueva actualización: estas son las novedades",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236310/gta-6-recibe-una-nueva-actualizacion-estas-son-las-novedades",
+      "spoiler": false
+    },
     {
       "id": "7fcaed3fca3b",
       "fecha": "2026-12-08T20:25:00Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/asi-es-impresionante-ps5-pro-gta-6-cual-solo-se-han-fabricado-100-unidades-que-rockstar-esta-mandando-influencers-streamers_7066332_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "0ec93d065248",
-      "fecha": "2026-11-26T16:16:25Z",
-      "titulo": "Los desarrolladores de GTA 6 han decidido su futuro y el resultado es muy diferente a lo que muchos imaginaban. Rockstar dice 'no' al sindicato",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/desarrolladores-gta-6-han-decidido-su-futuro-resultado-muy-diferente-a-que-muchos-imaginaban-rockstar-dice-no-al-sindicato",
       "spoiler": false
     }
   ]
