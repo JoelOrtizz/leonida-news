@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-09T22:38:42Z",
+  "actualizado": "2026-12-10T10:41:04Z",
   "elementos": [
+    {
+      "id": "a75e19c9ee54",
+      "fecha": "2026-12-10T10:00:00Z",
+      "titulo": "Todas las armas doradas de GTA 6 y cómo conseguirlas",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/todas-las-armas-doradas-gta-6-como-conseguirlas_7071414_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "e4326a4d2a94",
+      "fecha": "2026-12-10T08:00:27Z",
+      "titulo": "¿Cuándo se lanzará GTA 6 Online? Tenemos nuevo rumor con información interesante al respecto",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236366/cuando-se-lanzara-gta-6-online-tenemos-nuevo-rumor-con-informacion-interesante-al-respecto",
+      "spoiler": false
+    },
+    {
+      "id": "247c0e23375c",
+      "fecha": "2026-12-10T07:46:00Z",
+      "titulo": "Avisan: el multijugador de GTA 6 podría tardar meses en llegar y los más pesimistas apuntan a verano de 2027",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026344006/gta-6-online-se-haria-esperar-el-multijugador-de-rockstar-no-llegaria-hasta-primavera-de-2027-como-pronto/",
+      "spoiler": false
+    },
     {
       "id": "19bdf087164e",
       "fecha": "2026-12-09T20:17:35Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026331014/gta-6-sigue-haciendo-historia-en-las-plataformas-de-streaming-y-ya-acumula-mas-de-420-millones-de-horas-vistas/",
-      "spoiler": false
-    },
-    {
-      "id": "86d659a729c2",
-      "fecha": "2026-11-27T10:00:00Z",
-      "titulo": "10 cosas que deberías hacer nada más empezar el capítulo 3 de GTA 6, incluyendo objetos que puedes perderte",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/10-cosas-que-deberias-hacer-nada-mas-empezar-capitulo-3-gta-6-incluyendo-objetos-que-puedes-perderte_7066405_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "572cebb73661",
-      "fecha": "2026-11-27T09:33:46Z",
-      "titulo": "Una descarga no puede igualar esto: así se vivieron en Japón los lanzamientos de GTA 6 y Ocarina of Time Remake",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/una-descarga-no-puede-igualar-esto-asi-se-vivieron-japon-los-lanzamientos-gta-6-ocarina-of-time-remake_7066558_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "58c070600345",
-      "fecha": "2026-11-27T09:03:21Z",
-      "titulo": "Ver la tele en GTA 6 es más deprimente que divertido, salvo por un programa",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236006/ver-la-tele-en-gta-6-es-mas-deprimente-que-divertido-salvo-por-un-programa",
       "spoiler": false
     }
   ]
