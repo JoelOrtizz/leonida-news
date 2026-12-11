@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-11T00:27:56Z",
+  "actualizado": "2026-12-11T08:09:17Z",
   "elementos": [
+    {
+      "id": "786b69e35f14",
+      "fecha": "2026-12-11T04:15:21Z",
+      "titulo": "Confirmado: GTA 6 es el mejor juego del año y se corona con el premio GOTY. Estos son todos los ganadores de los The Game Awards 2026",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/confirmado-gta-6-mejor-juego-ano-se-corona-premio-goty-estos-todos-ganadores-the-game-awards-2026",
+      "spoiler": false
+    },
+    {
+      "id": "b02a7df0f4a3",
+      "fecha": "2026-12-11T03:56:57Z",
+      "titulo": "Después de su desencuentro con Rockstar por GTA VI, esta famosa cantante ficha ahora por 007: First Light",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/007-first-light/236439/despues-de-su-desencuentro-con-rockstar-por-gta-vi-esta-famosa-cantante-ficha-ahora-por-007-first-li",
+      "spoiler": false
+    },
     {
       "id": "179ddcffad48",
       "fecha": "2026-12-10T17:48:00Z",
@@ -2375,30 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/pablo-lluch-experto-musica-gta-vi-tienes-sobrino-primo-jugando-sientate-a-su-lado-escucha-como-creacion-directo",
-      "spoiler": false
-    },
-    {
-      "id": "638fb96572fd",
-      "fecha": "2026-11-27T14:03:25Z",
-      "titulo": "Dinero rápido y fácil: este método para robar cajeros en GTA 6 es infalible",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236007/dinero-rapido-y-facil-este-metodo-para-robar-cajeros-en-gta-6-es-infalible",
-      "spoiler": false
-    },
-    {
-      "id": "69649e793fcb",
-      "fecha": "2026-11-27T12:33:24Z",
-      "titulo": "El gran golpe de GTA 6 podría ser la mejor misión de Rockstar hasta la fecha, pero solo si la haces mal",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235998/el-gran-golpe-de-gta-6-podria-ser-la-mejor-mision-de-rockstar-hasta-la-fecha-pero-solo-si-la-haces-m",
       "spoiler": false
     }
   ]
