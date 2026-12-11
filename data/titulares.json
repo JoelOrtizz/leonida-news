@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-11T08:09:17Z",
+  "actualizado": "2026-12-11T11:42:34Z",
   "elementos": [
+    {
+      "id": "a7c8c8ef412f",
+      "fecha": "2026-12-11T09:45:00Z",
+      "titulo": "GTA 6 hace historia en The Game Awards y supera a Clair Obscur Expedition 33 como el juego con más premios, aunque tiene truco",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-hace-historia-the-game-awards-supera-clair-obscur-expedition-33-como-juego-con-mas-premios-aunque-tiene-truco_7072132_0.html",
+      "spoiler": false
+    },
     {
       "id": "786b69e35f14",
       "fecha": "2026-12-11T04:15:21Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/grand-theft-auto-vi/236028/jason-podria-tener-un-pasado-con-mandy-en-gta-6-despues-de-todo",
-      "spoiler": false
-    },
-    {
-      "id": "24d2aec1a6e2",
-      "fecha": "2026-11-27T15:30:22Z",
-      "titulo": "Pablo Lluch, experto en música, sobre GTA VI: \"Si tienes un sobrino o un primo jugando, siéntate a su lado y escucha, es como una creación en directo\"",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/pablo-lluch-experto-musica-gta-vi-tienes-sobrino-primo-jugando-sientate-a-su-lado-escucha-como-creacion-directo",
       "spoiler": false
     }
   ]
