@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-12T00:41:29Z",
+  "actualizado": "2026-12-12T11:56:01Z",
   "elementos": [
+    {
+      "id": "16a173414f8a",
+      "fecha": "2026-12-12T11:15:00Z",
+      "titulo": "GTA 6 es tan realista que deja boquiabiertos a expertos reales con detalles de los que pocos se han dado cuenta",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026346009/gta-6-es-tan-realista-que-deja-boquiabiertos-a-expertos-reales-con-detalles-de-los-que-pocos-se-han-dado-cuenta/",
+      "spoiler": false
+    },
+    {
+      "id": "f77ba9ccee5a",
+      "fecha": "2026-12-12T10:00:00Z",
+      "titulo": "Cómo conseguir una cámara de fotos en GTA 6, uno de los objetos más raros de todo el juego",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-una-camara-fotos-gta-6-uno-los-objetos-mas-raros-todo-juego_7072295_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "f726724b72ca",
+      "fecha": "2026-12-12T09:00:00Z",
+      "titulo": "GTA 6 ha hecho justicia ganando el GOTY: Arthur Morgan y Red Dead Redemption 2 por fin tienen su redención",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-ha-hecho-justicia-ganando-goty-arthur-morgan-red-dead-redemption-2-por-fin-tienen-su-redencion_7072165_3.html",
+      "spoiler": false
+    },
+    {
+      "id": "2bea198efad0",
+      "fecha": "2026-12-12T08:15:00Z",
+      "titulo": "GTA 6 te deja arruinar por completo uno de los momentos más esperados y épicos de todo el juego",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026346001/gta-6-te-deja-arruinar-por-completo-uno-de-los-momentos-mas-esperados-y-epicos-de-todo-el-juego/",
+      "spoiler": false
+    },
     {
       "id": "e0ad7a793c2d",
       "fecha": "2026-12-11T17:30:00Z",
@@ -2351,54 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/como-llevar-cabo-atracos-perfectos-gta-6-trucos-para-maximizar-dinero-obtenido-detalles-que-no-debes-pasar-por-alto_7066726_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "697e1bf563b9",
-      "fecha": "2026-11-28T08:15:00Z",
-      "titulo": "Rockstar lo admite: el sexo en GTA 6 fue de lo más difícil de hacer",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026332001/rockstar-lo-admite-el-sexo-en-gta-6-fue-de-lo-mas-dificil-de-hacer/",
-      "spoiler": false
-    },
-    {
-      "id": "3b2727ab4aad",
-      "fecha": "2026-11-28T05:46:20Z",
-      "titulo": "Digital Foundry pone a prueba GTA 6 en XBOX One gracias a la nube de Microsoft. El resultado es mejor de lo esperado",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/xbox-one/noticias/digital-foundry-pone-a-prueba-gta-6-xbox-one-gracias-a-nube-microsoft-resultado-mejor-esperado",
-      "spoiler": false
-    },
-    {
-      "id": "f54d86222da9",
-      "fecha": "2026-11-27T18:49:51Z",
-      "titulo": "Un exdesarrollador de Rockstar cree que GTA 6 es \"casi perfecto\", aunque se ve superado en ciertos aspectos por Red Dead Redemption 2",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/un-exdesarrollador-rockstar-cree-que-gta-6-es-casi-perfecto-aunque-se-ve-superado-ciertos-aspectos-por-red-dead-redemption-2_7066913_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "43373367fa61",
-      "fecha": "2026-11-27T16:40:50Z",
-      "titulo": "GTA VI puede salirte mucho más barato si sabes dónde mirar",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/compras/236032/gta-vi-puede-salirte-mucho-mas-barato-si-sabes-donde-mirar",
       "spoiler": false
     }
   ]
