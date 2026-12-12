@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-12T11:56:01Z",
+  "actualizado": "2026-12-12T23:16:03Z",
   "elementos": [
+    {
+      "id": "089fd6725283",
+      "fecha": "2026-12-12T14:00:30Z",
+      "titulo": "Aquí tienes 99 nuevos detalles increíbles de GTA 6",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236248/aqui-tienes-99-nuevos-detalles-increibles-de-gta-6",
+      "spoiler": false
+    },
+    {
+      "id": "94834b557d5b",
+      "fecha": "2026-12-12T14:00:24Z",
+      "titulo": "GTA 6 es un gran éxito, pero los fan tienen una lista de deseos bastante clara",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236313/gta-6-es-un-gran-exito-pero-los-fan-tienen-una-lista-de-deseos-bastante-clara",
+      "spoiler": false
+    },
+    {
+      "id": "b41a4fc4c6e0",
+      "fecha": "2026-12-12T12:00:00Z",
+      "titulo": "Las mejores motos de GTA 6: cuáles son y cómo puedes conseguir la más rápida",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/las-mejores-motos-gta-6-cuales-son-como-puedes-conseguir-mas-rapida_7072524_0.html",
+      "spoiler": false
+    },
     {
       "id": "16a173414f8a",
       "fecha": "2026-12-12T11:15:00Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.eurogamer.es/ventas-espana-gta-6-es-el-mejor-lanzamiento-de-la-historia-del-pais-sumando-11-millones-entre-fisico-y-digital",
-      "spoiler": false
-    },
-    {
-      "id": "a38083c7ef48",
-      "fecha": "2026-11-28T10:15:00Z",
-      "titulo": "Un desarrollador de GTA 6 homenajea a su madre fallecida dentro del juego: 'Estoy muy agradecido'",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026332005/un-desarrollador-de-gta-6-homenajea-a-su-madre-fallecida-dentro-del-juego-estoy-muy-agradecido/",
-      "spoiler": false
-    },
-    {
-      "id": "3d1e59969d40",
-      "fecha": "2026-11-28T10:00:00Z",
-      "titulo": "54 controles y mecánicas que GTA 6 no explica y que permiten desde deslizarte por encima del capó a sentarte en el suelo o insultar desde el coche",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/54-controles-mecanicas-que-gta-6-no-explica-que-permiten-desde-deslizarte-por-encima-capo-sentarte-suelo-insultar-desde-coche_7066657_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "b1e3b7a4cf75",
-      "fecha": "2026-11-28T10:00:00Z",
-      "titulo": "Cómo llevar a cabo atracos perfectos en GTA 6, trucos para maximizar el dinero obtenido y detalles que no debes pasar por alto",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-llevar-cabo-atracos-perfectos-gta-6-trucos-para-maximizar-dinero-obtenido-detalles-que-no-debes-pasar-por-alto_7066726_0.html",
       "spoiler": false
     }
   ]
