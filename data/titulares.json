@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-12-11T11:42:34Z",
+  "actualizado": "2026-12-12T00:41:29Z",
   "elementos": [
+    {
+      "id": "e0ad7a793c2d",
+      "fecha": "2026-12-11T17:30:00Z",
+      "titulo": "GTA 6 habría vendido 60 millones de copias y acariciaría el top 10 de los juegos más vendidos de la historia",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026345057/gta-6-habria-vendido-60-millones-de-copias-y-acariciaria-el-top-10-de-los-juegos-mas-vendidos-de-la-historia/",
+      "spoiler": false
+    },
+    {
+      "id": "d2539cf45019",
+      "fecha": "2026-12-11T15:54:00Z",
+      "titulo": "¿Ha superado GTA 6 a Clair Obsur: Expedition 33 en The Game Awards? Sí, pero hay 'trampa'",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026345050/ha-superado-gta-6-a-clair-obsur-expedition-33-en-the-game-awards-si-pero-hay-trampa/",
+      "spoiler": false
+    },
+    {
+      "id": "98c6c89cc4ab",
+      "fecha": "2026-12-11T15:11:00Z",
+      "titulo": "¿Cuánto ocupa Final Fantasy VII Revelation? Su enorme tamaño supera el mundo de GTA 6",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026345045/cuanto-ocupa-final-fantasy-vii-revelation-su-enorme-tamano-supera-el-mundo-de-gta-6/",
+      "spoiler": false
+    },
+    {
+      "id": "8e0b0e21a297",
+      "fecha": "2026-12-11T13:13:00Z",
+      "titulo": "GTA 6 baja del 99 en Metacritic y deja de ser el juego mejor valorado de la historia por un nuevo análisis",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026345042/gta-6-baja-del-99-en-metacritic-y-deja-de-ser-el-juego-mejor-valorado-de-la-historia-por-un-nuevo-analisis/",
+      "spoiler": false
+    },
+    {
+      "id": "80168986111f",
+      "fecha": "2026-12-11T12:00:00Z",
+      "titulo": "Cómo encontrar un huevo de Pascua (literal) en GTA 6 y activar una escena secreta",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-encontrar-un-huevo-pascua-literal-gta-6-activar-una-escena-secreta_7072010_0.html",
+      "spoiler": false
+    },
     {
       "id": "a7c8c8ef412f",
       "fecha": "2026-12-11T09:45:00Z",
@@ -2339,66 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/compras/236032/gta-vi-puede-salirte-mucho-mas-barato-si-sabes-donde-mirar",
-      "spoiler": false
-    },
-    {
-      "id": "06d8f1676f88",
-      "fecha": "2026-11-27T16:25:38Z",
-      "titulo": "La actriz de Lucía en GTA 6, Manni L. Perez, desvela que ha trabajado en el juego de Rockstar durante casi una década",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/actriz-lucia-gta-6-manni-l-perez-desvela-que-ha-trabajado-juego-rockstar-durante-casi-una-decada_7066853_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "29ce2f8e4b1a",
-      "fecha": "2026-11-27T16:00:00Z",
-      "titulo": "GTA 6: cómo conseguir las mejoras permanentes de vida, concentración y energía con misiones secretas que puedes perderte",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-como-conseguir-las-mejoras-permanentes-vida-concentracion-energia-con-misiones-secretas-que-puedes-perderte_7066453_0.html",
-      "spoiler": true
-    },
-    {
-      "id": "78db675b7b47",
-      "fecha": "2026-11-27T15:42:07Z",
-      "titulo": "Cómo reparar o modificar un vehículo en GTA 6",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/como-reparar-modificar-vehiculo-gta-6",
-      "spoiler": false
-    },
-    {
-      "id": "83a2dbdf71b4",
-      "fecha": "2026-11-27T15:36:00Z",
-      "titulo": "GTA 6 ya habría vendido 53 millones de copias en una semana y generado 4700 millones de dólares",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026331032/gta-6-ya-habria-vendido-53-millones-de-copias-en-una-semana-y-generado-4700-millones-de-dolares/",
-      "spoiler": false
-    },
-    {
-      "id": "fa66726a6a84",
-      "fecha": "2026-11-27T15:33:20Z",
-      "titulo": "Jason podría tener un pasado con Mandy en GTA 6 después de todo",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236028/jason-podria-tener-un-pasado-con-mandy-en-gta-6-despues-de-todo",
       "spoiler": false
     }
   ]
