@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-12T23:16:03Z",
+  "actualizado": "2026-12-13T09:44:30Z",
   "elementos": [
+    {
+      "id": "cb5f910632bf",
+      "fecha": "2026-12-13T08:15:00Z",
+      "titulo": "Rockstar dice que GTA 6 parece casi infinito, pero que cada encuentro se percibe hecho a mano y con alma",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026347001/rockstar-dice-que-gta-6-parece-casi-infinito-pero-que-cada-encuentro-se-percibe-hecho-a-mano-y-con-alma/",
+      "spoiler": false
+    },
     {
       "id": "089fd6725283",
       "fecha": "2026-12-12T14:00:30Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026332009/la-ambicion-de-gta-6-hubo-un-equipo-entero-solo-para-adaptar-animaciones-a-distintos-cuerpos/",
-      "spoiler": false
-    },
-    {
-      "id": "3e2e8d36ffe0",
-      "fecha": "2026-11-28T10:29:20Z",
-      "titulo": "Ventas España: GTA 6 es el mejor lanzamiento de la historia del país, sumando 1,1 millones entre físico y digital",
-      "fuente": "Eurogamer.es",
-      "fuenteId": "eurogamer-es",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.eurogamer.es/ventas-espana-gta-6-es-el-mejor-lanzamiento-de-la-historia-del-pais-sumando-11-millones-entre-fisico-y-digital",
       "spoiler": false
     }
   ]
