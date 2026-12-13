@@ -1,6 +1,90 @@
 {
-  "actualizado": "2026-12-13T09:44:30Z",
+  "actualizado": "2026-12-13T22:58:53Z",
   "elementos": [
+    {
+      "id": "09d4c668e9cb",
+      "fecha": "2026-12-13T14:03:20Z",
+      "titulo": "Esta nueva app es perfecta para las parejas que estén viciadas a GTA 6",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236300/esta-nueva-app-es-perfecta-para-las-parejas-que-esten-viciadas-a-gta-6",
+      "spoiler": false
+    },
+    {
+      "id": "1b608c744e8d",
+      "fecha": "2026-12-13T12:00:00Z",
+      "titulo": "Cyberpunk 2077 recibe dos nuevas y poderosas armas, un móvil a lo GTA 6, una nueva casa, eventos dinámicos y muchas más mejoras vía mod",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/cyberpunk-2077-recibe-dos-nuevas-poderosas-armas-un-movil-gta-6-una-nueva-casa-eventos-dinamicos-muchas-mas-mejoras-via-mod_7072510_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "9ca9738f1d8f",
+      "fecha": "2026-12-13T11:45:00Z",
+      "titulo": "Completa un Ironman en GTA 6 en más de 12 horas y se queja de que había poco público y no cortaron el tráfico",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026347011/completa-un-ironman-en-gta-6-en-mas-de-12-horas-y-se-queja-de-que-habia-poco-publico-y-no-cortaron-el-trafico/",
+      "spoiler": false
+    },
+    {
+      "id": "1fc218eeac0d",
+      "fecha": "2026-12-13T11:30:00Z",
+      "titulo": "Un veterano de Naughty Dog ve GTA 6 y cree que Rockstar lleva \"siguiendo los pasos\" del estudio de Sony \"mucho tiempo\"",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/un-veterano-naughty-dog-ve-gta-6-cree-que-rockstar-lleva-siguiendo-los-pasos-estudio-sony-mucho-tiempo_7072736_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "3a71ee38a1c0",
+      "fecha": "2026-12-13T10:45:00Z",
+      "titulo": "El efecto GTA 6 en la vida real: la policía registra una caída en las llamadas por delitos tras su estreno",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026347009/el-efecto-gta-6-en-la-vida-real-la-policia-registra-una-caida-en-las-llamadas-por-delitos-tras-su-estreno/",
+      "spoiler": false
+    },
+    {
+      "id": "325d00e890bf",
+      "fecha": "2026-12-13T10:00:00Z",
+      "titulo": "Cómo activar la misión secreta de la policía corrupta en GTA 6 y encontrar una escopeta exclusiva",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-activar-mision-secreta-policia-corrupta-gta-6-encontrar-una-escopeta-exclusiva_7072375_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "9f7c726200f0",
+      "fecha": "2026-12-13T09:45:00Z",
+      "titulo": "Un actor de GTA 6 graba el momento en que le cuenta a su hijo que sale en el juego tras 5 años de secreto",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026347004/un-actor-de-gta-6-graba-el-momento-en-que-le-cuenta-a-su-hijo-que-sale-en-el-juego-tras-5-anos-de-secreto/",
+      "spoiler": false
+    },
     {
       "id": "cb5f910632bf",
       "fecha": "2026-12-13T08:15:00Z",
@@ -2315,90 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/capitulo-1-gta-6-me-ha-dado-las-20-mejores-horas-juego-2026-todo-es-gracias-riesgo-que-ha-asumido-rockstar_7065233_3.html",
-      "spoiler": false
-    },
-    {
-      "id": "899f2fddf589",
-      "fecha": "2026-11-29T05:06:19Z",
-      "titulo": "Si creías que GTA 6 iba a cambiar la opinión de aquellos que odian los videojuegos, déjame darte una mala noticia",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/creias-que-gta-6-iba-a-cambiar-opinion-que-odian-videojuegos-dejame-darte-mala-noticia",
-      "spoiler": false
-    },
-    {
-      "id": "ac43df077b5c",
-      "fecha": "2026-11-28T22:09:01Z",
-      "titulo": "GTA 6 ya estaría a las puertas del top 10 de videojuegos más vendidos de la historia con apenas una semana en el mercado",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-estaria-a-puertas-top-10-videojuegos-vendidos-historia-apenas-semana-mercado",
-      "spoiler": false
-    },
-    {
-      "id": "94e645e60ed9",
-      "fecha": "2026-11-28T18:30:24Z",
-      "titulo": "Rockstar confirma por qué no incluyó una parodia de Disney World en GTA 6. Había un buen motivo para ello",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-confirma-que-no-incluyo-parodia-disney-world-gta-6-habia-buen-motivo-para-ello",
-      "spoiler": false
-    },
-    {
-      "id": "2c342354bc50",
-      "fecha": "2026-11-28T16:00:29Z",
-      "titulo": "Al terminar el primer capítulo de GTA 6 pon esto en tu lista de tareas: valdrá la pena",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235961/al-terminar-el-primer-capitulo-de-gta-6-pon-esto-en-tu-lista-de-tareas-valdra-la-pena",
-      "spoiler": false
-    },
-    {
-      "id": "0d109ebdd3e2",
-      "fecha": "2026-11-28T14:00:24Z",
-      "titulo": "¿Imagen real o GTA 6? El nivel de detalle que consigue este juego está volviendo loca a la gente en Internet",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235886/imagen-real-o-gta-6-el-nivel-de-detalle-que-consigue-este-juego-esta-volviendo-loca-a-la-gente-en-in",
-      "spoiler": false
-    },
-    {
-      "id": "ca2cf45d89bc",
-      "fecha": "2026-11-28T12:30:00Z",
-      "titulo": "GTA 6 vende 53 millones de copias en su primera semana, según estima un análisis, y casi está entre los 10 juegos más vendidos de la historia",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-vende-53-millones-copias-su-primera-semana-segun-estima-un-analisis-casi-esta-entre-los-10-juegos-mas-vendidos-historia_7066991_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "cbffa00fda8c",
-      "fecha": "2026-11-28T11:15:00Z",
-      "titulo": "La ambición de GTA 6: hubo un equipo entero solo para adaptar animaciones a distintos cuerpos",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026332009/la-ambicion-de-gta-6-hubo-un-equipo-entero-solo-para-adaptar-animaciones-a-distintos-cuerpos/",
       "spoiler": false
     }
   ]
