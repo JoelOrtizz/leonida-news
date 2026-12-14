@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-13T22:58:53Z",
+  "actualizado": "2026-12-14T10:08:08Z",
   "elementos": [
+    {
+      "id": "64a6c423f61d",
+      "fecha": "2026-12-14T09:57:57Z",
+      "titulo": "Descubren que la forma de hacer un atraco perfecto o limpio en GTA 6 es también la forma más sucia: tirando estiércol a su interior",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/descubren-que-forma-hacer-un-atraco-perfecto-limpio-gta-6-es-tambien-forma-mas-sucia-tirando-estiercol-su-interior_7073024_0.html",
+      "spoiler": false
+    },
     {
       "id": "09d4c668e9cb",
       "fecha": "2026-12-13T14:03:20Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026333006/es-oficial-gta-6-esta-conectado-con-red-dead-redemption-2-y-este-detalle-lo-demuestra/",
-      "spoiler": false
-    },
-    {
-      "id": "b97c4f0e1141",
-      "fecha": "2026-11-29T09:00:17Z",
-      "titulo": "El Capítulo 1 de GTA 6 me ha dado las 20 mejores horas de juego del 2026 y todo es gracias al riesgo que ha asumido Rockstar",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/capitulo-1-gta-6-me-ha-dado-las-20-mejores-horas-juego-2026-todo-es-gracias-riesgo-que-ha-asumido-rockstar_7065233_3.html",
       "spoiler": false
     }
   ]
