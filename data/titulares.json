@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-14T10:08:08Z",
+  "actualizado": "2026-12-15T03:55:24Z",
   "elementos": [
+    {
+      "id": "f8a79f752d31",
+      "fecha": "2026-12-14T18:51:52Z",
+      "titulo": "Si pensabas que GTA VI era grande, espera a ver Final Fantasy VII Revelation",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/final-fantasy-vii-remake-part-3/236539/si-pensabas-que-gta-vi-era-grande-espera-a-ver-final-fantasy-vii-revelation",
+      "spoiler": false
+    },
+    {
+      "id": "6d0f0b303ddf",
+      "fecha": "2026-12-14T18:10:00Z",
+      "titulo": "Un logro de GTA 6 provocó que XBOX suspendiera a jugadores por una automatización de IA",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026348020/un-logro-de-gta-6-provoco-que-xbox-suspendiera-a-jugadores-por-una-automatizacion-de-ia/",
+      "spoiler": false
+    },
+    {
+      "id": "7317df10d74e",
+      "fecha": "2026-12-14T12:30:00Z",
+      "titulo": "XBOX la ha liado con GTA 6 y su sistema de baneos. Ha castigado a sus propios jugadores por desbloquear un logro",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/xbox-ha-liado-gta-6-su-sistema-baneos-ha-castigado-a-sus-propios-jugadores-desbloquear-logro",
+      "spoiler": false
+    },
+    {
+      "id": "35a7bde9b840",
+      "fecha": "2026-12-14T10:31:22Z",
+      "titulo": "Algunos de los mejores juegos del año están a mínimo histórico en el Día sin IVA de MediaMarkt: GTA VI, Ocarina of Time y más",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/seleccion/noticias/algunos-mejores-juegos-ano-estan-a-minimo-historico-dia-iva-mediamarkt-gta-vi-ocarina-of-time",
+      "spoiler": false
+    },
     {
       "id": "64a6c423f61d",
       "fecha": "2026-12-14T09:57:57Z",
@@ -2351,54 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/grand-theft-auto-vi/235887/rockstar-sabia-perfectamente-lo-que-hacia-cuando-diseno-este-mural-en-gta-6-y-los-jugadores-han-caid",
-      "spoiler": false
-    },
-    {
-      "id": "cc1c50c668d0",
-      "fecha": "2026-11-29T12:45:00Z",
-      "titulo": "Así cambia el gameplay de GTA 6 dependiendo del peso de los protagonistas: ¿cómo afecta estar gordo?",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026333013/asi-cambia-el-gameplay-de-gta-6-dependiendo-del-peso-de-los-protagonistas-como-afecta-estar-gordo/",
-      "spoiler": false
-    },
-    {
-      "id": "c30e25dbc980",
-      "fecha": "2026-11-29T12:00:00Z",
-      "titulo": "Dónde encontrar las 45 revistas de GTA 6 que desbloquean estilos únicos para Jason y Lucia",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/donde-encontrar-las-32-revistas-gta-6-que-desbloquean-estilos-unicos-para-jason-lucia_7066948_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "96dfbd88792c",
-      "fecha": "2026-11-29T11:15:00Z",
-      "titulo": "El director de arte de GTA 6 descarta copiar una ciudad tal cual para la saga: 'Sería mucho menos satisfactorio'",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026333010/el-director-de-arte-de-gta-6-descarta-copiar-una-ciudad-tal-cual-para-la-saga-seria-mucho-menos-satisfactorio/",
-      "spoiler": false
-    },
-    {
-      "id": "7623bdca2580",
-      "fecha": "2026-11-29T09:15:00Z",
-      "titulo": "Es oficial: GTA 6 está conectado con Red Dead Redemption 2 y este detalle lo demuestra",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026333006/es-oficial-gta-6-esta-conectado-con-red-dead-redemption-2-y-este-detalle-lo-demuestra/",
       "spoiler": false
     }
   ]
