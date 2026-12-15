@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-15T03:55:24Z",
+  "actualizado": "2026-12-15T12:55:39Z",
   "elementos": [
+    {
+      "id": "c6555d2c267c",
+      "fecha": "2026-12-15T12:00:00Z",
+      "titulo": "Los mejores bancos de GTA 6 para robar y conseguir más de 100.000 dólares con cada atraco",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/los-mejores-bancos-gta-6-para-robar-conseguir-mas-100-000-dolares-con-cada-atraco_7073449_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "1584684f74b7",
+      "fecha": "2026-12-15T11:20:00Z",
+      "titulo": "Un directivo de Epic afirma que ningún aspecto de GTA 6 está fuera del alcance de la IA, y que en unos meses, un ejército de agentes será capaz de crear juegos similares",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/un-directivo-epic-afirma-que-ningun-aspecto-gta-6-esta-fuera-alcance-ia-que-unos-meses-un-ejercito-agentes-sera-capaz-crear-juegos-similares_7073588_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "ed631798a139",
+      "fecha": "2026-12-15T10:15:26Z",
+      "titulo": "Rockstar hizo GTA 6 en 8 años. Epic Games dice que podría hacer lo mismo con IA y estrenarlo como si fuera un Call of Duty",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-hizo-gta-6-8-anos-epic-games-dice-que-podria-hacer-ia-estrenarlo-como-fuera-call-of-duty",
+      "spoiler": false
+    },
     {
       "id": "f8a79f752d31",
       "fecha": "2026-12-14T18:51:52Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/no-todo-seria-gta-online-futuro-gta-6-podria-traer-buenas-noticias-para-fans-modo-historia",
-      "spoiler": false
-    },
-    {
-      "id": "4c49c804c1d7",
-      "fecha": "2026-11-29T16:18:45Z",
-      "titulo": "Todos los Talleres de GTA 6 y qué ofrece cada uno",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/todos-talleres-gta-6-que-ofrece-cada-uno",
-      "spoiler": false
-    },
-    {
-      "id": "67ac46ee0d32",
-      "fecha": "2026-11-29T15:30:00Z",
-      "titulo": "Incluso desarrolladores de GTA 6 \"pensaban que nunca llegaría el día\" de su estreno, dice el codirector de Rockstar North: \"Parece surrealista\"",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/incluso-desarrolladores-gta-6-pensaban-que-nunca-llegaria-dia-su-estreno-dice-codirector-rockstar-north-parece-surrealista_7067194_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "e2f523856896",
-      "fecha": "2026-11-29T14:03:19Z",
-      "titulo": "Rockstar sabía perfectamente lo que hacía cuando diseñó este mural en GTA 6: y los jugadores han caído como moscas",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/235887/rockstar-sabia-perfectamente-lo-que-hacia-cuando-diseno-este-mural-en-gta-6-y-los-jugadores-han-caid",
       "spoiler": false
     }
   ]
