@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-15T12:55:39Z",
+  "actualizado": "2026-12-15T16:10:24Z",
   "elementos": [
+    {
+      "id": "b0d7e8bcde5b",
+      "fecha": "2026-12-15T13:07:00Z",
+      "titulo": "GTA 6 impulsó el número de jugadores de GTA 4 y Red Dead Redemption 2 en Steam: batieron sus récords históricos",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026349013/gta-6-impulso-el-numero-de-jugadores-de-gta-4-y-red-dead-redemption-2-en-steam-batieron-sus-records-historicos/",
+      "spoiler": false
+    },
     {
       "id": "c6555d2c267c",
       "fecha": "2026-12-15T12:00:00Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-vi-ha-creado-problema-que-fans-zelda-descubrieron-2017-que-no-tengo-claro-que-rockstar-vaya-a-poder-hacer-nintendo",
-      "spoiler": false
-    },
-    {
-      "id": "db33e25495e0",
-      "fecha": "2026-11-29T18:51:56Z",
-      "titulo": "No todo sería GTA Online. El futuro de GTA 6 podría traer buenas noticias para los fans del modo historia",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/no-todo-seria-gta-online-futuro-gta-6-podria-traer-buenas-noticias-para-fans-modo-historia",
       "spoiler": false
     }
   ]
