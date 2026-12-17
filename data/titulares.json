@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-12-17T14:30:22Z",
+  "actualizado": "2026-12-17T20:41:25Z",
   "elementos": [
+    {
+      "id": "f35fc17e1a6c",
+      "fecha": "2026-12-17T17:17:18Z",
+      "titulo": "Ventas de juegos y consolas en USA durante noviembre de 2026: GTA 6 y Ocarina of Time dominan con Xbox Series X|S vendiendo un 207% más que en 2025",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/ventas-juegos-consolas-usa-durante-noviembre-2026-gta-6-ocarina-of-time-dominan-con-xbox-series-x-s-vendiendo-un-207-mas-que-2025_7074950_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "a3d8331e1cb8",
+      "fecha": "2026-12-17T16:29:00Z",
+      "titulo": "China endurece las restricciones a GTA 6 y una polémica por la bandera de Taiwán podría ser el motivo",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026351039/china-endurece-las-restricciones-a-gta-6-y-una-polemica-por-la-bandera-de-taiwan-podria-ser-el-motivo/",
+      "spoiler": false
+    },
+    {
+      "id": "dae79e1900f8",
+      "fecha": "2026-12-17T16:00:30Z",
+      "titulo": "¿Qué podemos esperar de GTA 6 en 2027?",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236658/que-podemos-esperar-de-gta-6-en-2027",
+      "spoiler": false
+    },
+    {
+      "id": "9b49ff8b87b6",
+      "fecha": "2026-12-17T15:46:00Z",
+      "titulo": "GTA 6 y Zelda Ocarina of Time ya son los juegos más vendidos en EE. UU. para sus respectivas consolas",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026351036/gta-6-y-zelda-ocarina-of-time-ya-son-los-juegos-mas-vendidos-en-ee-uu-para-sus-respectivas-consolas/",
+      "spoiler": false
+    },
+    {
+      "id": "d57b2772a15d",
+      "fecha": "2026-12-17T15:13:00Z",
+      "titulo": "El nuevo Profesor Layton conquista Japón en una semana en la que GTA 6 desaparece de los más vendidos",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026351035/el-nuevo-profesor-layton-conquista-japon-en-una-semana-en-la-que-gta-6-desaparece-de-los-mas-vendidos/",
+      "spoiler": false
+    },
+    {
+      "id": "9607ccfcc745",
+      "fecha": "2026-12-17T14:19:00Z",
+      "titulo": "GTA 6 ya tiene un speedrun de menos de 24 horas casi un mes desde su lanzamiento",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026351032/gta-6-ya-tiene-un-speedrun-de-menos-de-24-horas-casi-un-mes-desde-su-lanzamiento/",
+      "spoiler": false
+    },
     {
       "id": "aaf61722d718",
       "fecha": "2026-12-17T14:00:00Z",
@@ -2327,78 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026334015/rockstar-actualiza-gta-6-que-cambia-exactamente-en-el-nuevo-parche-01003000/",
-      "spoiler": false
-    },
-    {
-      "id": "a59e978288c1",
-      "fecha": "2026-11-30T17:03:11Z",
-      "titulo": "Red Dead Redemption 2 también recoge las recompensas del éxito de GTA 6",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236059/red-dead-redemption-2-tambien-recoge-las-recompensas-del-exito-de-gta-6",
-      "spoiler": false
-    },
-    {
-      "id": "85aeba74e7e0",
-      "fecha": "2026-11-30T16:48:00Z",
-      "titulo": "Rockstar soluciona definitivamente el bug de GTA 6 que impedía que disfrutáramos de lluvias y tormentas",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026334029/rockstar-soluciona-definitivamente-el-bug-de-gta-6-que-impedia-que-disfrutaramos-de-lluvias-y-tormentas/",
-      "spoiler": false
-    },
-    {
-      "id": "cd7d721f8d88",
-      "fecha": "2026-11-30T16:03:14Z",
-      "titulo": "En GTA 6 puedes liarla y estropear por completo una de las partes más increíbles del juego",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236075/en-gta-6-puedes-liarla-y-estropear-por-completo-una-de-las-partes-mas-increibles-del-juego",
-      "spoiler": false
-    },
-    {
-      "id": "3a275547170e",
-      "fecha": "2026-11-30T16:00:00Z",
-      "titulo": "Movimientos de lucha secretos que puedes realizar en GTA 6 y el juego no te cuenta",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/movimientos-lucha-secretos-que-puedes-realizar-gta-6-juego-no-te-cuenta_7067629_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "6696103a7bba",
-      "fecha": "2026-11-30T15:02:00Z",
-      "titulo": "Rockstar elimina el bug de GTA 6 que permitía jugar en primera persona y la comunidad lo lamenta",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026334023/rockstar-elimina-el-bug-de-gta-6-que-permitia-jugar-en-primera-persona-y-la-comunidad-lo-lamenta/",
-      "spoiler": false
-    },
-    {
-      "id": "24286d1764b3",
-      "fecha": "2026-11-30T14:02:56Z",
-      "titulo": "¿Breaking Bad en GTA 6? Estas son las mejores referencias encontradas por los fans",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-2/236070/breaking-bad-en-gta-6-estas-son-las-mejores-referencias-encontradas-por-los-fans",
       "spoiler": false
     }
   ]
