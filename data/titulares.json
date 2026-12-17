@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-17T02:41:01Z",
+  "actualizado": "2026-12-17T14:30:22Z",
   "elementos": [
+    {
+      "id": "aaf61722d718",
+      "fecha": "2026-12-17T14:00:00Z",
+      "titulo": "El garaje y vehículo único que puedes conseguir gratis en GTA 6 casi desde el principio y que muchos jugadores se están perdiendo",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/garaje-vehiculo-unico-que-puedes-conseguir-gratis-gta-6-casi-desde-principio-que-muchos-jugadores-se-estan-perdiendo_7073796_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "c22ca70c79e7",
+      "fecha": "2026-12-17T12:00:00Z",
+      "titulo": "Todo sobre los meteoritos de GTA 6: cuántos hay, para qué sirven y cómo investigar el misterio que los rodea",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/todo-sobre-los-meteoritos-gta-6-cuantos-hay-para-que-sirven-como-investigar-misterio-que-los-rodea_7074507_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "9905311bc8a7",
+      "fecha": "2026-12-17T11:32:00Z",
+      "titulo": "El actor Anthony Mackie, actual Capitán América en Marvel, revela que jugó a GTA 6 meses antes de su lanzamiento",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026351021/el-actor-anthony-mackie-actual-capitan-america-en-marvel-revela-que-jugo-a-gta-6-meses-antes-de-su-lanzamiento/",
+      "spoiler": false
+    },
+    {
+      "id": "cb13d2345e10",
+      "fecha": "2026-12-17T10:00:00Z",
+      "titulo": "Cómo conseguir un set de ropa táctica completo en GTA 6 tanto para Jason como para Lucía",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-un-set-ropa-tactica-completo-gta-6-tanto-para-jason-como-para-lucia_7074541_0.html",
+      "spoiler": false
+    },
     {
       "id": "995f5b7e8917",
       "fecha": "2026-12-17T01:24:14Z",
@@ -2351,54 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/grand-theft-auto-2/236070/breaking-bad-en-gta-6-estas-son-las-mejores-referencias-encontradas-por-los-fans",
-      "spoiler": false
-    },
-    {
-      "id": "48f93e5af08c",
-      "fecha": "2026-11-30T14:00:00Z",
-      "titulo": "Cómo pescar al pez más raro de GTA 6: localización del anzuelo y premio por conseguirlo",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-pescar-pez-mas-raro-gta-6-localizacion-anzuelo-premio-por-conseguirlo_7067622_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "31af575b7c22",
-      "fecha": "2026-11-30T13:39:53Z",
-      "titulo": "GTA 6 recibe la actualización 1.003 en PS5 y Xbox para corregir errores de las misiones, la climatología y otros aspectos, aunque los fans esperan que no se elimine este glitch",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-recibe-actualizacion-1-003-ps5-xbox-para-corregir-errores-las-misiones-climatologia-otros-aspectos-aunque-los-fans-esperan-que-no-se-elimine-este-glitch_7067649_0.html",
-      "spoiler": true
-    },
-    {
-      "id": "fe7dd078cc44",
-      "fecha": "2026-11-30T13:33:00Z",
-      "titulo": "GTA 6 vuelve a hacer historia. Esta vez es, irónicamente, gracias a su disco",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236079/gta-6-vuelve-a-hacer-historia-esta-vez-es-ironicamente-gracias-a-su-disco",
-      "spoiler": false
-    },
-    {
-      "id": "eda5c30103fc",
-      "fecha": "2026-11-30T13:02:56Z",
-      "titulo": "Rockstar se ha cargado el glitch más popular de GTA 6, y la comunidad ha reaccionado como cabría esperar",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236077/rockstar-se-ha-cargado-el-glitch-mas-popular-de-gta-6-y-la-comunidad-ha-reaccionado-como-cabria-espe",
       "spoiler": false
     }
   ]
