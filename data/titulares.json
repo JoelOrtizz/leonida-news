@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-16T18:10:32Z",
+  "actualizado": "2026-12-17T02:41:01Z",
   "elementos": [
+    {
+      "id": "995f5b7e8917",
+      "fecha": "2026-12-17T01:24:14Z",
+      "titulo": "Hace 5 años, la demo gráfica de Matrix nos hizo soñar con el futuro de los videojuegos. Hoy GTA 6 la supera",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/hace-5-anos-demo-grafica-matrix-nos-hizo-sonar-futuro-videojuegos-hoy-gta-6-supera",
+      "spoiler": false
+    },
     {
       "id": "217d5b806938",
       "fecha": "2026-12-16T17:45:58Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/grand-theft-auto-vi/236077/rockstar-se-ha-cargado-el-glitch-mas-popular-de-gta-6-y-la-comunidad-ha-reaccionado-como-cabria-espe",
-      "spoiler": false
-    },
-    {
-      "id": "5afe11672f02",
-      "fecha": "2026-11-30T11:47:00Z",
-      "titulo": "Descubren que GTA 6 consume la batería del DualSense el doble de rápido que otros juegos",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026334017/descubren-que-gta-6-consume-la-bateria-del-dualsense-el-doble-de-rapido-que-otros-juegos/",
       "spoiler": false
     }
   ]
