@@ -1,6 +1,90 @@
 {
-  "actualizado": "2026-12-18T14:10:55Z",
+  "actualizado": "2026-12-18T20:43:20Z",
   "elementos": [
+    {
+      "id": "dc9626e137b0",
+      "fecha": "2026-12-18T19:00:24Z",
+      "titulo": "¿Cuánto llevas de partida en GTA 6? Ya hay quien ha conseguido pasárselo en menos de 24 horas",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236659/cuanto-llevas-de-partida-en-gta-6-ya-hay-quien-ha-conseguido-pasarselo-en-menos-de-24-horas",
+      "spoiler": false
+    },
+    {
+      "id": "b8432662cbd9",
+      "fecha": "2026-12-18T17:35:00Z",
+      "titulo": "GTA 6 arrasa en los premios de los jugadores de PlayStation: es su GOTY de PS5",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026352038/gta-6-arrasa-en-los-premios-de-los-jugadores-de-playstation-es-su-goty-de-ps5/",
+      "spoiler": false
+    },
+    {
+      "id": "0f2c3c23f71b",
+      "fecha": "2026-12-18T17:00:30Z",
+      "titulo": "La solución a la mayoría de tus problemas en GTA 6 es... la caca",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236584/la-solucion-a-la-mayoria-de-tus-problemas-en-gta-6-es-la-caca",
+      "spoiler": false
+    },
+    {
+      "id": "e842d4b73070",
+      "fecha": "2026-12-18T16:38:00Z",
+      "titulo": "Quienes han jugado a GTA 6 siguen dedicando la mayoría de su tiempo de juego al título de Rockstar",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026352034/quienes-han-jugado-a-gta-6-siguen-dedicando-la-mayoria-de-su-tiempo-de-juego-al-titulo-de-rockstar/",
+      "spoiler": false
+    },
+    {
+      "id": "6a57bf6f4701",
+      "fecha": "2026-12-18T16:25:00Z",
+      "titulo": "Un directivo de Epic insiste en que en 2027 se podrá crear un juego como GTA 6 con IA en unos meses",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026352033/un-directivo-de-epic-insiste-en-que-en-2027-se-podra-crear-un-juego-como-gta-6-con-ia-en-unos-meses/",
+      "spoiler": false
+    },
+    {
+      "id": "5d64b9f8711f",
+      "fecha": "2026-12-18T16:00:25Z",
+      "titulo": "Se puede \"volar\" en GTA 6. Es algo complejo, pero los fans han encontrado un método infalible para hacerlo",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236541/se-puede-volar-en-gta-6-es-algo-complejo-pero-los-fans-han-encontrado-un-metodo-infalible-para-hacer",
+      "spoiler": false
+    },
+    {
+      "id": "6ea315d90435",
+      "fecha": "2026-12-18T14:00:00Z",
+      "titulo": "Cómo forzar que aparezca la publicación de Snapmatic de 1010 GROTTI CHEETAH en GTA 6, necesario para poder conseguir el coche gratis",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-forzar-que-aparezca-publicacion-snapmatic-1010-grotti-cheetah-gta-6-necesario-para-poder-conseguir-coche-gratis_7074812_0.html",
+      "spoiler": false
+    },
     {
       "id": "9c9108ab9f9d",
       "fecha": "2026-12-18T13:15:09Z",
@@ -2315,90 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/grand-theft-auto-vi/236125/rockstar-parcheo-el-glitch-mas-popular-de-gta-6-pero-los-fans-han-conseguido-traerlo-de-vuelta",
-      "spoiler": false
-    },
-    {
-      "id": "e59d978cda05",
-      "fecha": "2026-12-01T12:07:00Z",
-      "titulo": "Encuentran otra forma de jugar a GTA 6 en primera persona después de que Rockstar lo arreglase en el último parche",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026335022/encuentran-otra-forma-de-jugar-a-gta-6-en-primera-persona-despues-de-que-rockstar-lo-arreglase-en-el-ultimo-parche/",
-      "spoiler": false
-    },
-    {
-      "id": "0e275f1d7458",
-      "fecha": "2026-12-01T12:00:00Z",
-      "titulo": "Cómo conseguir dinero infinito en GTA 6 tras la actualización 1.003 que acaba de estrenar el juego",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-dinero-infinito-gta-6-tras-actualizacion-1-003-que-acaba-estrenar-juego_7067882_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "a542479bea83",
-      "fecha": "2026-12-01T11:39:00Z",
-      "titulo": "GTA 6 consigue un nuevo hito: es la primera banda sonora de un juego que logra el primer puesto en Billboard 200",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026335020/gta-6-consigue-un-nuevo-hito-es-la-primera-banda-sonora-de-un-juego-que-logra-el-primer-puesto-en-billboard-200/",
-      "spoiler": false
-    },
-    {
-      "id": "2264b2af0486",
-      "fecha": "2026-12-01T11:00:28Z",
-      "titulo": "\"¿Es 'woke' porque hay una protagonista femenina?\". Las críticas a GTA 6 y Lucía han sacado de quicio a un veterano de la saga",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/woke-porque-hay-protagonista-femenina-criticas-a-gta-6-lucia-han-sacado-quicio-a-veterano-saga",
-      "spoiler": false
-    },
-    {
-      "id": "6ccd302edeac",
-      "fecha": "2026-12-01T11:00:23Z",
-      "titulo": "Mi referencia favorita en GTA 6 tiene todavía más gracia si conoces la gran polémica de Rockstar al respecto",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236114/mi-referencia-favorita-en-gta-6-tiene-todavia-mas-gracia-si-conoces-la-gran-polemica-de-rockstar-al",
-      "spoiler": false
-    },
-    {
-      "id": "65ca0627072e",
-      "fecha": "2026-12-01T10:30:19Z",
-      "titulo": "El que faltaba: Rockstar ha corregido otro de los glitches más populares de GTA 6",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236112/el-que-faltaba-rockstar-ha-corregido-otro-de-los-glitches-mas-populares-de-gta-6",
-      "spoiler": false
-    },
-    {
-      "id": "da1bc7a276d6",
-      "fecha": "2026-12-01T10:10:15Z",
-      "titulo": "¿Red Dead Redemption 3 seguirá a GTA 6? Un veterano de Rockstar no cree que ese sea el siguiente proyecto",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/red-dead-redemption-3-seguira-gta-6-un-veterano-rockstar-no-cree-que-ese-sea-siguiente-proyecto_7068001_0.html",
       "spoiler": false
     }
   ]
