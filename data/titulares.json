@@ -1,6 +1,54 @@
 {
-  "actualizado": "2026-12-18T20:43:20Z",
+  "actualizado": "2026-12-19T13:27:05Z",
   "elementos": [
+    {
+      "id": "17679afda8e4",
+      "fecha": "2026-12-19T12:30:00Z",
+      "titulo": "Ned Luke, el actor de Michael en GTA 5, afirma que la historia de GTA 6 es superior a la de su juego",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/ned-luke-actor-michael-gta-5-afirma-que-historia-gta-6-es-superior-su-juego_7075631_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "49cfe2b736bd",
+      "fecha": "2026-12-19T11:00:00Z",
+      "titulo": "Vuelve a Vice City y descubre el mundo de GTA VI: el regalo con el que triunfas estas navidades seguro",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/recomendados/vuelve-vice-city-descubre-mundo-gta-vi-regalo-con-que-triunfas-estas-navidades-seguro_7075046_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "0b292b759e53",
+      "fecha": "2026-12-19T10:00:00Z",
+      "titulo": "Cómo teletransportarte o viajar rápido a tu casa en GTA 6 sin gastar dinero: todos los métodos posibles y cuál es el más rápido",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-teletransportarte-viajar-rapido-tu-casa-gta-6-sin-gastar-dinero-todos-los-metodos-posibles-cual-es-mas-rapido_7075418_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "e1de2b3923ea",
+      "fecha": "2026-12-19T08:45:00Z",
+      "titulo": "'Nadie dijo que era un GTA durante el rodaje': actor de GTA 6 habla del secretismo alrededor del juego",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026353002/nadie-dijo-que-era-un-gta-durante-el-rodaje-actor-de-gta-6-habla-del-secretismo-alrededor-del-juego/",
+      "spoiler": false
+    },
     {
       "id": "dc9626e137b0",
       "fecha": "2026-12-18T19:00:24Z",
@@ -2351,54 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.3djuegos.com/juegos/subnautica-2/noticias/solo-habia-juego-capaz-hacer-que-me-olvidase-seguir-jugando-a-gta-vi-mejor-todo-que-siquiera-esta-terminado",
-      "spoiler": false
-    },
-    {
-      "id": "98201ee446c6",
-      "fecha": "2026-12-01T16:00:00Z",
-      "titulo": "Cómo conseguir el coche de Spider-Man en GTA 6 y 20.000$: localización del mejor punto de \"loot\" de todo el juego",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-coche-spider-man-gta-6-20-000-localizacion-mejor-punto-loot-todo-juego_7068208_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "8267f587800e",
-      "fecha": "2026-12-01T15:00:28Z",
-      "titulo": "Los jugadores de GTA 6 descubren cómo encontrar al NPC \"indestructible\" al estilo Terminator",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236087/los-jugadores-de-gta-6-descubren-como-encontrar-al-npc-indestructible-al-estilo-terminator",
-      "spoiler": false
-    },
-    {
-      "id": "25f65ccd8468",
-      "fecha": "2026-12-01T14:00:00Z",
-      "titulo": "Cómo resolver el caso del segundo asesino en serie de GTA 6: el vecindario de la muerte",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-resolver-caso-segundo-asesino-serie-gta-6-vecindario-muerte_7068204_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "fb47f561264b",
-      "fecha": "2026-12-01T13:31:56Z",
-      "titulo": "Rockstar parcheó el glitch más popular de GTA 6, pero los fans han conseguido traerlo de vuelta",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236125/rockstar-parcheo-el-glitch-mas-popular-de-gta-6-pero-los-fans-han-conseguido-traerlo-de-vuelta",
       "spoiler": false
     }
   ]
