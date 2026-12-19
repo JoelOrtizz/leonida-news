@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-19T13:27:05Z",
+  "actualizado": "2026-12-19T19:55:25Z",
   "elementos": [
+    {
+      "id": "2dd4a01c56f6",
+      "fecha": "2026-12-19T18:03:20Z",
+      "titulo": "Ahora que ya te conoces bien GTA 6, es hora de ponerse a prueba. Con todos ustedes... el Geoguessr de Leónida",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236632/ahora-que-ya-te-conoces-bien-gta-6-es-hora-de-ponerse-a-prueba-con-todos-ustedes-el-geoguessr-de-leo",
+      "spoiler": false
+    },
+    {
+      "id": "372b12717a97",
+      "fecha": "2026-12-19T14:00:00Z",
+      "titulo": "Los dos mejores métodos para conseguir dinero infinito en GTA 6 de manera muy fácil tras la última actualización (versión 930.087.001)",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/los-dos-mejores-metodos-para-conseguir-dinero-infinito-gta-6-manera-muy-facil-tras-ultima-actualizacion-version-930-087-001_7075354_0.html",
+      "spoiler": false
+    },
     {
       "id": "17679afda8e4",
       "fecha": "2026-12-19T12:30:00Z",
@@ -2375,30 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026335034/gta-6-es-el-goty-para-la-revista-time-que-selecciona-los-mejores-juegos-del-ano-con-sonadas-ausencias/",
-      "spoiler": false
-    },
-    {
-      "id": "3a1792133fe3",
-      "fecha": "2026-12-01T16:30:00Z",
-      "titulo": "Los fans de GTA 6 investigan si los actores de Jason y Lucía también son pareja en la vida real, y hay varias pistas que apuntan a ello",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/los-fans-gta-6-investigan-si-los-actores-jason-lucia-tambien-son-pareja-vida-real-hay-varias-pistas-que-apuntan-ello_7068296_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "c7131a21a983",
-      "fecha": "2026-12-01T16:00:28Z",
-      "titulo": "Sólo había un juego capaz de hacer que me olvidase de seguir jugando a GTA VI, y lo mejor de todo es que ni siquiera está terminado",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/subnautica-2/noticias/solo-habia-juego-capaz-hacer-que-me-olvidase-seguir-jugando-a-gta-vi-mejor-todo-que-siquiera-esta-terminado",
       "spoiler": false
     }
   ]
