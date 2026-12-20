@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-19T19:55:25Z",
+  "actualizado": "2026-12-20T01:18:47Z",
   "elementos": [
+    {
+      "id": "1aaef2fcc449",
+      "fecha": "2026-12-19T20:31:11Z",
+      "titulo": "GTA 6: Rockstar ha incluido una pantalla de muerte exclusiva para una sola misión, que no verás en ningún otro lugar",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-rockstar-ha-incluido-pantalla-muerte-exclusiva-para-sola-mision-que-no-veras-ningun-otro-lugar",
+      "spoiler": false
+    },
     {
       "id": "2dd4a01c56f6",
       "fecha": "2026-12-19T18:03:20Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026335035/nadie-jugo-a-otra-cosa-gta-6-acaparo-el-40-de-todas-las-horas-en-ps5-y-xbox-en-su-semana-de-estreno/",
-      "spoiler": false
-    },
-    {
-      "id": "faf397b95a02",
-      "fecha": "2026-12-01T16:57:00Z",
-      "titulo": "GTA 6 es el GOTY para la revista Time, que selecciona los mejores juegos del año con sonadas ausencias",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026335034/gta-6-es-el-goty-para-la-revista-time-que-selecciona-los-mejores-juegos-del-ano-con-sonadas-ausencias/",
       "spoiler": false
     }
   ]
