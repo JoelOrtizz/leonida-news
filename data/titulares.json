@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-12-20T01:18:47Z",
+  "actualizado": "2026-12-20T13:36:58Z",
   "elementos": [
+    {
+      "id": "74d23622da58",
+      "fecha": "2026-12-20T12:00:00Z",
+      "titulo": "Cómo conseguir las 5 mejores armas silenciadas en GTA 6, ideales para atracos y oportunidades de robo donde es mejor pasar desapercibido",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-las-5-mejores-armas-silenciadas-gta-6-ideales-para-atracos-oportunidades-robo-donde-es-mejor-pasar-desapercibido_7075585_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "e491350580d0",
+      "fecha": "2026-12-20T10:45:00Z",
+      "titulo": "El jefe de Rockstar defiende la historia de amor de GTA 6: 'Es un acto rebelde en un mundo tan polarizado'",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026354009/el-jefe-de-rockstar-defiende-la-historia-de-amor-de-gta-6-es-un-acto-rebelde-en-un-mundo-tan-polarizado/",
+      "spoiler": false
+    },
+    {
+      "id": "206c008b76cd",
+      "fecha": "2026-12-20T10:00:24Z",
+      "titulo": "Una de las mejores misiones secundarias de GTA 6 no podría llevarse a cabo sin Lucía al volante",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236529/una-de-las-mejores-misiones-secundarias-de-gta-6-no-podria-llevarse-a-cabo-sin-lucia-al-volante",
+      "spoiler": true
+    },
+    {
+      "id": "46753c17ba43",
+      "fecha": "2026-12-20T08:45:00Z",
+      "titulo": "Los encuentros aleatorios de Red Dead Redemption 2 marcaron el altísimo listón de calidad de GTA 6",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026354002/los-encuentros-aleatorios-de-red-dead-redemption-2-marcaron-el-altisimo-liston-de-calidad-de-gta-6/",
+      "spoiler": false
+    },
+    {
+      "id": "128254a2855f",
+      "fecha": "2026-12-20T08:00:25Z",
+      "titulo": "Puede que no te acuerdes, pero ya has visto a la protagonista de GTA 6 en Marvel",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/jessica-jones/236630/puede-que-no-te-acuerdes-pero-ya-has-visto-a-la-protagonista-de-gta-6-en-marvel",
+      "spoiler": false
+    },
+    {
+      "id": "e84bf702483c",
+      "fecha": "2026-12-20T07:00:00Z",
+      "titulo": "9 novedades, actualizaciones y contenido que GTA 6 debería implementar en un futuro para hacer aún más impresionante su mundo abierto",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/9-novedades-actualizaciones-contenido-que-gta-6-deberia-implementar-un-futuro-para-hacer-aun-mas-impresionante-su-mundo-abierto_7073993_0.html",
+      "spoiler": false
+    },
     {
       "id": "1aaef2fcc449",
       "fecha": "2026-12-19T20:31:11Z",
@@ -2327,78 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026336003/no-gta-6-no-ha-sufrido-downgrade-grafico-tras-sus-actualizaciones-digital-foundry-explica-que-esta-pasando/",
-      "spoiler": false
-    },
-    {
-      "id": "7bab43a723a6",
-      "fecha": "2026-12-01T20:55:59Z",
-      "titulo": "La revista Time elige los mejores juegos de 2026, en una lista que incluye a Resident Evil Requiem, GTA 6 y The Blood of Dawnwalker",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/revista-time-elige-los-mejores-juegos-2026-una-lista-que-incluye-resident-evil-requiem-gta-6-the-blood-of-dawnwalker_7068426_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "0f5087baffcb",
-      "fecha": "2026-12-01T20:46:22Z",
-      "titulo": "Rockstar ha vendido más de 32,5 millones de copias de GTA 6, pero hay otra cifra que impresiona y supera muchos récords vistos hasta ahora",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-ha-vendido-32-5-millones-copias-gta-6-hay-otra-cifra-que-impresiona-supera-muchos-records-vistos-ahora",
-      "spoiler": false
-    },
-    {
-      "id": "e9b1c3041872",
-      "fecha": "2026-12-01T19:16:21Z",
-      "titulo": "Hay vida más allá de GTA 6. Nos despedimos de 2026 con los 27 estrenos de diciembre que nos han llamado la atención",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/recopilacion/noticias/hay-vida-alla-gta-6-nos-despedimos-2026-27-estrenos-diciembre-que-nos-han-llamado-atencion",
-      "spoiler": false
-    },
-    {
-      "id": "9d25cf13caf0",
-      "fecha": "2026-12-01T18:42:06Z",
-      "titulo": "¿Se ve peor GTA 6 tras recibir los parches? Digital Foundry pone fin a los rumores con una explicación muy sencilla",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/se-ve-peor-gta-6-tras-recibir-los-parches-digital-foundry-pone-fin-los-rumores-con-una-explicacion-muy-sencilla_7068378_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "45074246b88f",
-      "fecha": "2026-12-01T17:00:23Z",
-      "titulo": "Los robos de GTA 6 están llegando al mundo real, hay un \"Jason Duval\" con la mano muy larga en EEUU",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236092/los-robos-de-gta-6-estan-llegando-al-mundo-real-hay-un-jason-duval-con-la-mano-muy-larga-en-eeuu",
-      "spoiler": false
-    },
-    {
-      "id": "167d6ff51858",
-      "fecha": "2026-12-01T16:57:00Z",
-      "titulo": "Nadie jugó a otra cosa: GTA 6 acaparó el 40 % de todas las horas en PS5 y Xbox en su semana de estreno",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026335035/nadie-jugo-a-otra-cosa-gta-6-acaparo-el-40-de-todas-las-horas-en-ps5-y-xbox-en-su-semana-de-estreno/",
       "spoiler": false
     }
   ]
