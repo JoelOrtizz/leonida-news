@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-22T15:10:38Z",
+  "actualizado": "2026-12-22T21:38:08Z",
   "elementos": [
+    {
+      "id": "b86096f9f530",
+      "fecha": "2026-12-22T18:37:15Z",
+      "titulo": "Los jugadores de GTA 6 prefieren disfrutar de Leónida a su ritmo: menos del 12% ha completado la historia",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/los-jugadores-gta-6-prefieren-disfrutar-leonida-su-ritmo-menos-12-ha-completado-historia_7076890_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "29acf39d8768",
+      "fecha": "2026-12-22T16:40:48Z",
+      "titulo": "Digital Foundry elige los juegos con mejores gráficos de 2026, incluyendo títulos como GTA 6, Crimson Desert y Gears of War E-Day",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/digital-foundry-elige-los-juegos-con-mejores-graficos-2026-incluyendo-titulos-como-gta-6-crimson-desert-gears-of-war-day_7076853_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "47f83c316bc4",
+      "fecha": "2026-12-22T15:31:14Z",
+      "titulo": "GTA VI se desploma a su precio mínimo histórico: no esperes más para jugarlo porque este es el momento perfecto",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/compras/236787/gta-vi-se-desploma-a-su-precio-minimo-historico-no-esperes-mas-para-jugarlo-porque-este-es-el-moment",
+      "spoiler": false
+    },
     {
       "id": "b9605325e16c",
       "fecha": "2026-12-22T14:00:08Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026337010/gta-6-habria-tenido-un-presupuesto-enorme-para-su-musica-mas-que-cualquier-otro-juego-o-pelicula/",
-      "spoiler": false
-    },
-    {
-      "id": "c4844d80d589",
-      "fecha": "2026-12-03T09:00:26Z",
-      "titulo": "Rockstar Games barajó la posibilidad de incluir un tercer protagonista en GTA 6, y los fans ya han descubierto referencias al respecto",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236179/rockstar-games-barajo-la-posibilidad-de-incluir-un-tercer-protagonista-en-gta-6-y-los-fans-ya-han-de",
-      "spoiler": false
-    },
-    {
-      "id": "e869e74c1ef0",
-      "fecha": "2026-12-03T08:34:00Z",
-      "titulo": "GTA 6 iba a tener tres protagonistas como GTA 5, pero Rockstar decidió apostar por una historia de amor",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026337009/gta-6-iba-a-tener-tres-protagonistas-como-gta-5-pero-rockstar-decidio-apostar-por-una-historia-de-amor/",
-      "spoiler": false
-    },
-    {
-      "id": "0fe6a8f8b852",
-      "fecha": "2026-12-03T08:31:46Z",
-      "titulo": "GTA 6 iba a tener un tercer protagonista y algunos jugadores han encontrado pistas sobre este misterioso personaje descartado",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-iba-tener-un-tercer-protagonista-algunos-jugadores-han-encontrado-pistas-sobre-este-misterioso-personaje-descartado_7069053_0.html",
       "spoiler": false
     }
   ]
