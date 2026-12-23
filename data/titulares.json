@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-22T21:38:08Z",
+  "actualizado": "2026-12-23T15:01:19Z",
   "elementos": [
+    {
+      "id": "c95a72ff01aa",
+      "fecha": "2026-12-23T14:03:19Z",
+      "titulo": "GTA 6 pudo haber sido mucho más grande: Rockstar revela una ambiciosa idea que no funcionó",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236806/gta-6-pudo-haber-sido-mucho-mas-grande-rockstar-revela-una-ambiciosa-idea-que-no-funciono",
+      "spoiler": false
+    },
+    {
+      "id": "71b4566ca784",
+      "fecha": "2026-12-23T14:00:00Z",
+      "titulo": "Cómo resolver el misterio del triple asesinato del francotirador de GTA 6 y el modo de iniciar este desafío",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-resolver-misterio-triple-asesinato-francotirador-gta-6-modo-iniciar-este-desafio_7076929_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "5e63c38c8a01",
+      "fecha": "2026-12-23T12:00:00Z",
+      "titulo": "2026 ha sido un gran año para los videojuegos: un estudio detalla que el mercado ha crecido un 7,6%, con GTA 6 y Switch 2 como el juego y consola más vendidos",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/2026-ha-sido-un-gran-ano-para-los-videojuegos-un-estudio-detalla-que-mercado-ha-crecido-un-7-6-con-gta-6-switch-2-como-juego-consola-mas-vendidos_7077090_0.html",
+      "spoiler": false
+    },
     {
       "id": "b86096f9f530",
       "fecha": "2026-12-22T18:37:15Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/grand-theft-auto-vi/236168/esto-es-lo-que-rockstar-se-ha-gastado-presuntamente-en-las-canciones-de-gta-6",
-      "spoiler": false
-    },
-    {
-      "id": "44695f57cfa0",
-      "fecha": "2026-12-03T10:00:00Z",
-      "titulo": "Cómo encontrar al payaso asesino, uno de los easter eggs más temibles de GTA 6",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-encontrar-payaso-asesino-uno-los-easter-eggs-mas-temibles-gta-6_7068929_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "9c8d7faf672d",
-      "fecha": "2026-12-03T09:09:00Z",
-      "titulo": "GTA 6 arrasa en PS5 con casi 44 millones de jugadores semanales: Estos son los 20 juegos más jugados",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026337011/gta-6-arrasa-en-ps5-con-casi-44-millones-de-jugadores-semanales-estos-son-los-20-juegos-mas-jugados/",
-      "spoiler": false
-    },
-    {
-      "id": "6aa00a66b585",
-      "fecha": "2026-12-03T09:09:00Z",
-      "titulo": "GTA 6 habría tenido un presupuesto enorme para su música: más que cualquier otro juego o película",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026337010/gta-6-habria-tenido-un-presupuesto-enorme-para-su-musica-mas-que-cualquier-otro-juego-o-pelicula/",
       "spoiler": false
     }
   ]
