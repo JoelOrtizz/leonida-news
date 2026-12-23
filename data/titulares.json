@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-23T15:01:19Z",
+  "actualizado": "2026-12-23T21:26:20Z",
   "elementos": [
+    {
+      "id": "7366d182fcab",
+      "fecha": "2026-12-23T19:16:27Z",
+      "titulo": "GTA 6 no es solo un gran mundo abierto, también es una mina de oro de secretos y guiños. Estos son 100 detalles ocultos de lo nuevo de Rockstar",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-no-solo-gran-mundo-abierto-tambien-mina-oro-secretos-guinos-estos-100-detalles-ocultos-nuevo-rockstar",
+      "spoiler": false
+    },
+    {
+      "id": "4fa4b09b5588",
+      "fecha": "2026-12-23T16:22:00Z",
+      "titulo": "El futuro de GTA 6 en 2027: la cacareada versión para PC, GTA Online y una posible expansión para un jugador",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026357021/el-futuro-de-gta-6-en-2027-la-cacareada-version-para-pc-gta-online-y-una-posible-expansion-para-un-jugador/",
+      "spoiler": false
+    },
+    {
+      "id": "b216c57c9b37",
+      "fecha": "2026-12-23T15:22:51Z",
+      "titulo": "GTA VI recupera a uno de los personajes más queridos de la saga, y su regreso tiene más significado del que parece",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236794/gta-vi-recupera-a-uno-de-los-personajes-mas-queridos-de-la-saga-y-su-regreso-tiene-mas-significado-d",
+      "spoiler": false
+    },
     {
       "id": "c95a72ff01aa",
       "fecha": "2026-12-23T14:03:19Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026337023/trabajadores-de-gta-6-explican-por-que-rechazaron-al-sindicato-y-defienden-sus-condiciones-laborales-en-rockstar/",
-      "spoiler": false
-    },
-    {
-      "id": "cd4a137bc1a9",
-      "fecha": "2026-12-03T12:07:00Z",
-      "titulo": "GTA 6 es el mayor lanzamiento en 'formato físico' desde Zelda: Tears of the Kingdom pese a no incluir un disco",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026337021/gta-6-es-el-mayor-lanzamiento-en-formato-fisico-desde-zelda-tears-of-the-kingdom-pese-a-no-incluir-un-disco/",
-      "spoiler": false
-    },
-    {
-      "id": "2bc173bb0124",
-      "fecha": "2026-12-03T12:00:00Z",
-      "titulo": "Dónde encontrar los 11 animales legendarios de GTA 6: localización y recompensas que puedes ganar",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/donde-encontrar-los-11-animales-legendarios-gta-6-localizacion-recompensas-que-puedes-ganar_7068971_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "ffcbd1f259b9",
-      "fecha": "2026-12-03T11:03:24Z",
-      "titulo": "Esto es lo que Rockstar se ha gastado (presuntamente) en las canciones de GTA 6",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236168/esto-es-lo-que-rockstar-se-ha-gastado-presuntamente-en-las-canciones-de-gta-6",
       "spoiler": false
     }
   ]
