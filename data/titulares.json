@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-24T14:59:08Z",
+  "actualizado": "2026-12-24T21:23:45Z",
   "elementos": [
+    {
+      "id": "02ec9b04df55",
+      "fecha": "2026-12-24T17:30:00Z",
+      "titulo": "Los grandes representantes del videojuego en Japón eligen sus juegos del año, con GTA 6 y Zelda: Ocarina of Time Remake como claros favoritos",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/los-grandes-representantes-videojuego-japon-eligen-sus-juegos-ano-con-gta-6-zelda-ocarina-of-time-remake-como-claros-favoritos_7077514_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "0e6fe9138df6",
+      "fecha": "2026-12-24T16:37:00Z",
+      "titulo": "Jugadores de GTA 6 amenazaron al actor de Boobie por cómo su personaje trata a Lucía",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026358028/jugadores-de-gta-6-amenazaron-al-actor-de-boobie-por-como-su-personaje-trata-a-lucia/",
+      "spoiler": false
+    },
+    {
+      "id": "9d39a0e675d4",
+      "fecha": "2026-12-24T15:23:00Z",
+      "titulo": "El creador de Bioshock cree que GTA 6 demuestra que a PS5 y XBOX Series les queda vida por delante",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026358024/el-creador-de-bioshock-cree-que-gta-6-demuestra-que-a-ps5-y-xbox-series-les-queda-vida-por-delante/",
+      "spoiler": false
+    },
     {
       "id": "37c561c184d5",
       "fecha": "2026-12-24T14:00:00Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/si-banda-sonora-gta-6-es-espectacular-se-debe-pastizal-que-rockstar-ha-gastado-ella-cercano-los-16-millones-dolares_7069515_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "65b2a622e611",
-      "fecha": "2026-12-03T19:00:26Z",
-      "titulo": "¿Es el dinero realmente un problema en GTA 6? Puede que los fans estén cometiendo un error",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236187/es-el-dinero-realmente-un-problema-en-gta-6-puede-que-los-fans-esten-cometiendo-un-error",
-      "spoiler": false
-    },
-    {
-      "id": "fedd8ab9a810",
-      "fecha": "2026-12-03T17:17:56Z",
-      "titulo": "Los desarrolladores de GTA 6 explican por qué rechazan sindicarse en Rockstar: \"nos da miedo perder las bonificaciones por el éxito del juego\"",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/los-desarrolladores-gta-6-explican-por-que-rechazan-sindicarse-rockstar-nos-da-miedo-perder-las-bonificaciones-por-exito-juego_7069453_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "4b2f03ba1db7",
-      "fecha": "2026-12-03T16:34:00Z",
-      "titulo": "Rockstar confirma que GTA 6 tiene más de 30.000 personajes únicos",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026337035/rockstar-confirma-que-gta-6-tiene-mas-de-30000-personajes-unicos/",
       "spoiler": false
     }
   ]
