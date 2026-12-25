@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-12-24T21:23:45Z",
+  "actualizado": "2026-12-25T14:58:05Z",
   "elementos": [
+    {
+      "id": "9518d5798443",
+      "fecha": "2026-12-25T14:00:00Z",
+      "titulo": "Todos los personajes de GTA 6 a los que deberías salvar para conseguir mejoras y ventajas únicas",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/todos-los-personajes-gta-6-los-que-deberias-salvar-para-conseguir-mejoras-ventajas-unicas_7076268_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "794915b26f38",
+      "fecha": "2026-12-25T12:30:26Z",
+      "titulo": "Un modder ha fabricado la XBOX portátil que muchos esperaban de Microsoft. Es una Series S con la que se puede jugar a GTA 6",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/xbox-series-xs/noticias/modder-ha-fabricado-xbox-portatil-que-muchos-esperaban-microsoft-series-s-que-se-puede-jugar-a-gta-6",
+      "spoiler": false
+    },
+    {
+      "id": "729724568aa1",
+      "fecha": "2026-12-25T12:00:00Z",
+      "titulo": "Cómo resolver el misterio del cartel en pantano Bucksin de GTA 6 y qué recompensas consigues con ello",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-resolver-misterio-cartel-pantano-bucksin-gta-6-que-recompensas-consigues-con-ello_7077608_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "69e084cc5c80",
+      "fecha": "2026-12-25T10:00:00Z",
+      "titulo": "Cómo conseguir los calzoncillos blindados en GTA 6 y otras mejoras y curiosidades que casi nadie conoce",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-los-calzoncillos-blindados-gta-6-otras-mejoras-curiosidades-que-casi-nadie-conoce_7077355_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "cadcce4f4164",
+      "fecha": "2026-12-25T07:00:00Z",
+      "titulo": "Los 50 mejores juegos de 2026, según su nota en Metacritic: GTA 6, Zelda Ocarina of Time y el resto de grandes joyas del año",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/los-50-mejores-juegos-2026-segun-su-nota-metacritic-gta-6-zelda-ocarina-of-time-resto-grandes-joyas-ano_7076147_0.html",
+      "spoiler": false
+    },
     {
       "id": "02ec9b04df55",
       "fecha": "2026-12-24T17:30:00Z",
@@ -2339,66 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/los-fans-gta-6-crean-una-alucinante-web-para-compartir-outfits-modelitos-jason-lucia-asi-puedes-saber-como-comprar-mejor-ropa_7069357_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "5695530bd4ca",
-      "fecha": "2026-12-04T09:07:29Z",
-      "titulo": "GTA 6 y Zelda Ocarina of Time Remake no dan lugar a sorpresas y lideran los juegos más vendidos de noviembre de 2026 en GAME",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-zelda-ocarina-of-time-remake-no-dan-lugar-sorpresas-lideran-los-juegos-mas-vendidos-noviembre-2026-game_7069627_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "8306ccc1c15e",
-      "fecha": "2026-12-04T08:57:00Z",
-      "titulo": "GTA 6 arrasó en su mes de estreno: fue el juego más vendido en GAME España durante noviembre",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026338011/gta-6-arraso-en-su-mes-de-estreno-fue-el-juego-mas-vendido-en-game-espana-durante-noviembre/",
-      "spoiler": false
-    },
-    {
-      "id": "f74633b23942",
-      "fecha": "2026-12-04T08:55:44Z",
-      "titulo": "Todo lo que puedes perder en el Capítulo 1 de GTA 6",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/todo-que-puedes-perder-capitulo-1-gta-6",
-      "spoiler": false
-    },
-    {
-      "id": "9239009f50be",
-      "fecha": "2026-12-04T06:51:00Z",
-      "titulo": "Rockstar sigue apostando por GTA Online tras GTA 6: Anuncia un evento navideño con coche gratis, actividades...",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026338001/rockstar-sigue-apostando-por-gta-online-tras-gta-6-anuncia-un-evento-navideno-con-coche-gratis-actividades/",
-      "spoiler": false
-    },
-    {
-      "id": "fe2a4ae592a3",
-      "fecha": "2026-12-03T19:26:19Z",
-      "titulo": "Si la banda sonora de GTA 6 es espectacular, se debe al pastizal que Rockstar ha gastado en ella, cercano a los 16 millones de dólares",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/si-banda-sonora-gta-6-es-espectacular-se-debe-pastizal-que-rockstar-ha-gastado-ella-cercano-los-16-millones-dolares_7069515_0.html",
       "spoiler": false
     }
   ]
