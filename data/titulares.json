@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-25T14:58:05Z",
+  "actualizado": "2026-12-25T21:26:07Z",
   "elementos": [
+    {
+      "id": "52f20f38a820",
+      "fecha": "2026-12-25T16:30:00Z",
+      "titulo": "Rockstar habla de lo que sucede al final de GTA 6, una decisión que no ha gustado a muchos jugadores, así como de las influencias de GTA 4",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/rockstar-habla-que-sucede-final-gta-6-una-decision-que-no-ha-gustado-muchos-jugadores-asi-como-las-influencias-gta-4_7077490_0.html",
+      "spoiler": false
+    },
     {
       "id": "9518d5798443",
       "fecha": "2026-12-25T14:00:00Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/como-hacer-que-coches-no-derrapen-al-conducirlos-gta-6",
-      "spoiler": false
-    },
-    {
-      "id": "12ed8877f803",
-      "fecha": "2026-12-04T10:00:00Z",
-      "titulo": "Los fans de GTA 6 crean una alucinante web para compartir outfits y modelitos de Jason y Lucía: así puedes saber cómo comprar la mejor ropa",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/los-fans-gta-6-crean-una-alucinante-web-para-compartir-outfits-modelitos-jason-lucia-asi-puedes-saber-como-comprar-mejor-ropa_7069357_0.html",
       "spoiler": false
     }
   ]
