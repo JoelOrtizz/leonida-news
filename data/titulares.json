@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-25T21:26:07Z",
+  "actualizado": "2026-12-26T02:31:19Z",
   "elementos": [
+    {
+      "id": "1e951277d6c3",
+      "fecha": "2026-12-26T00:30:00Z",
+      "titulo": "Un actor de uno de los personajes más misteriosos de GTA 6 deja la puerta abierta a un DLC",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026360001/un-actor-de-uno-de-los-personajes-mas-misteriosos-de-gta-6-deja-la-puerta-abierta-a-un-dlc/",
+      "spoiler": false
+    },
     {
       "id": "52f20f38a820",
       "fecha": "2026-12-25T16:30:00Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/grand-theft-auto-vi/236197/rockstar-llevaba-tiempo-dando-pistas-sobre-uno-de-los-grandes-giros-de-gta-6-y-nadie-se-habia-dado-c",
-      "spoiler": false
-    },
-    {
-      "id": "845c43f5129c",
-      "fecha": "2026-12-04T10:21:51Z",
-      "titulo": "Cómo hacer que los coches no derrapen al conducirlos en GTA 6",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/como-hacer-que-coches-no-derrapen-al-conducirlos-gta-6",
       "spoiler": false
     }
   ]
