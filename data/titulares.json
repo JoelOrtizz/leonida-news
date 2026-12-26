@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-26T02:31:19Z",
+  "actualizado": "2026-12-26T14:21:06Z",
   "elementos": [
+    {
+      "id": "6ef896f05bed",
+      "fecha": "2026-12-26T14:00:00Z",
+      "titulo": "5 ubicaciones secretas de GTA 6 para conseguir dinero fácil, coches, coleccionables y hasta un easter egg de Red Dead Redemption 2",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/5-ubicaciones-secretas-gta-6-para-conseguir-dinero-facil-coches-coleccionables-hasta-un-easter-egg-red-dead-redemption-2_7076650_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "5f34d270921c",
+      "fecha": "2026-12-26T12:00:00Z",
+      "titulo": "Cómo conseguir un set de prendas de protección contra sustancias peligrosas en GTA 6",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-un-set-prendas-proteccion-contra-sustancias-peligrosas-gta-6_7077409_0.html",
+      "spoiler": false
+    },
     {
       "id": "1e951277d6c3",
       "fecha": "2026-12-26T00:30:00Z",
@@ -2375,30 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/grand-theft-auto-vi/236232/el-gran-atraco-de-gta-6-puede-acabar-de-varias-formas-pero-conseguir-el-mejor-final-no-es-nada-facil",
-      "spoiler": false
-    },
-    {
-      "id": "d0c9f6558837",
-      "fecha": "2026-12-04T12:00:23Z",
-      "titulo": "Es más fácil entender el sistema de perfil criminal de GTA 6 si lo miras desde esta perspectiva",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236049/es-mas-facil-entender-el-sistema-de-perfil-criminal-de-gta-6-si-lo-miras-desde-esta-perspectiva",
-      "spoiler": false
-    },
-    {
-      "id": "194fae69754e",
-      "fecha": "2026-12-04T11:00:23Z",
-      "titulo": "Rockstar llevaba tiempo dando pistas sobre uno de los grandes giros de GTA 6 y nadie se había dado cuenta",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236197/rockstar-llevaba-tiempo-dando-pistas-sobre-uno-de-los-grandes-giros-de-gta-6-y-nadie-se-habia-dado-c",
       "spoiler": false
     }
   ]
