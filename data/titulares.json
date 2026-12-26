@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-26T14:21:06Z",
+  "actualizado": "2026-12-26T20:16:05Z",
   "elementos": [
+    {
+      "id": "770ad54cd65d",
+      "fecha": "2026-12-26T15:30:00Z",
+      "titulo": "A Jacqueline, la señora de 82 años que disfrutaba de GTA 6 en una residencia, le han regalado una Xbox Series S para que juegue todo lo que quiera",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/jacqueline-senora-82-anos-que-disfrutaba-gta-6-una-residencia-le-han-regalado-una-xbox-series-s-para-que-juegue-todo-que-quiera_7077871_0.html",
+      "spoiler": false
+    },
     {
       "id": "6ef896f05bed",
       "fecha": "2026-12-26T14:00:00Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/como-recuperar-coche-jason-gta-6-despues-capitulo-1_7069896_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "837ece67f98d",
-      "fecha": "2026-12-04T13:30:20Z",
-      "titulo": "El gran atraco de GTA 6 puede acabar de varias formas, pero conseguir el mejor final no es nada fácil: así es como funciona",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236232/el-gran-atraco-de-gta-6-puede-acabar-de-varias-formas-pero-conseguir-el-mejor-final-no-es-nada-facil",
       "spoiler": false
     }
   ]
