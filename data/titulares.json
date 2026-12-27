@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-27T14:43:01Z",
+  "actualizado": "2026-12-27T20:52:06Z",
   "elementos": [
+    {
+      "id": "eced0bb342f4",
+      "fecha": "2026-12-27T18:35:44Z",
+      "titulo": "El año de GTA 6 también ha sido uno de los peores para la industria de los videojuegos",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/ano-gta-6-tambien-ha-sido-uno-peores-para-industria-videojuegos",
+      "spoiler": false
+    },
     {
       "id": "3175aa0e138e",
       "fecha": "2026-12-27T12:00:00Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/marvel-s-iron-man-se-anota-otro-tanto-su-favor-tendra-edicion-fisica-con-disco-no-un-codigo-gta-6_7070044_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "dec73df497b4",
-      "fecha": "2026-12-04T18:19:03Z",
-      "titulo": "Uno de los minijuegos de GTA 6 esconde un mapa ultradetallado, que sugiere un posible DLC de Liberty City",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/uno-los-minijuegos-gta-6-esconde-un-mapa-ultradetallado-que-sugiere-un-posible-dlc-liberty-city_7070031_0.html",
       "spoiler": false
     }
   ]
