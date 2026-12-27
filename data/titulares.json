@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-27T01:47:37Z",
+  "actualizado": "2026-12-27T14:43:01Z",
   "elementos": [
+    {
+      "id": "3175aa0e138e",
+      "fecha": "2026-12-27T12:00:00Z",
+      "titulo": "Cómo conseguir el coche más rápido de GTA 6: no te fíes de su aspecto inicial, alcanza una velocidad de 9,9",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-coche-mas-rapido-gta-6-no-te-fies-su-aspecto-inicial-alcanza-una-velocidad-9-9_7075574_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "6b50983e37b7",
+      "fecha": "2026-12-27T10:30:00Z",
+      "titulo": "Rockstar explica por qué el final de GTA 4 le hizo cambiar una importante decisión de diseño en GTA 6",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026361006/rockstar-explica-por-que-el-final-de-gta-4-le-hizo-cambiar-una-importante-decision-de-diseno-en-gta-6/",
+      "spoiler": false
+    },
+    {
+      "id": "2cf773e3a09a",
+      "fecha": "2026-12-27T06:35:00Z",
+      "titulo": "El verdadero jefe final de 2026 no era GTA 6, sino tu propia biblioteca de juegos",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/opinion/noticias/verdadero-jefe-final-2026-no-era-gta-6-sino-tu-propia-biblioteca-juegos",
+      "spoiler": false
+    },
     {
       "id": "495d74e675ab",
       "fecha": "2026-12-26T22:25:00Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/uno-los-minijuegos-gta-6-esconde-un-mapa-ultradetallado-que-sugiere-un-posible-dlc-liberty-city_7070031_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "3ce9fd1bd505",
-      "fecha": "2026-12-04T16:00:32Z",
-      "titulo": "Los speedrunners ya están haciendo de las suyas con GTA 6. Las estrategias son de lo más variopintas",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236229/los-speedrunners-ya-estan-haciendo-de-las-suyas-con-gta-6-las-estrategias-son-de-lo-mas-variopintas",
-      "spoiler": false
-    },
-    {
-      "id": "642f91dca46e",
-      "fecha": "2026-12-04T15:42:00Z",
-      "titulo": "GTA 6 tendrá un álbum recopilatorio con la música de una de sus emisoras de radio en marzo de 2027",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026338034/gta-6-tendra-un-album-recopilatorio-con-la-musica-de-una-de-sus-emisoras-de-radio-en-marzo-de-2027/",
-      "spoiler": false
-    },
-    {
-      "id": "cea6d6792055",
-      "fecha": "2026-12-04T15:04:00Z",
-      "titulo": "GTA 6 y su música serán protagonistas en The Game Awards 2026: anunciada una actuación especial en directo",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026338031/gta-6-y-su-musica-seran-protagonistas-en-the-game-awards-2026-anunciada-una-actuacion-especial-en-directo/",
       "spoiler": false
     }
   ]
