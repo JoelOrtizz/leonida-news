@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-26T20:16:05Z",
+  "actualizado": "2026-12-27T01:47:37Z",
   "elementos": [
+    {
+      "id": "495d74e675ab",
+      "fecha": "2026-12-26T22:25:00Z",
+      "titulo": "GTA 6 puede recuperar uno de los grandes atractivos de GTA 5. Los dueños de Rockstar registran una marca que apunta en esa dirección",
+      "fuente": "3DJuegos",
+      "fuenteId": "3djuegos",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-podria-recuperar-uno-grandes-atractivos-gta-5-duenos-rockstar-registran-marca-que-apunta-esa-direccion",
+      "spoiler": false
+    },
     {
       "id": "770ad54cd65d",
       "fecha": "2026-12-26T15:30:00Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026338031/gta-6-y-su-musica-seran-protagonistas-en-the-game-awards-2026-anunciada-una-actuacion-especial-en-directo/",
-      "spoiler": false
-    },
-    {
-      "id": "665d747e6f57",
-      "fecha": "2026-12-04T14:00:00Z",
-      "titulo": "Cómo recuperar el coche de Jason en GTA 6 después del Capítulo 1",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-recuperar-coche-jason-gta-6-despues-capitulo-1_7069896_0.html",
       "spoiler": false
     }
   ]
