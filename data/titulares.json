@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-12-28T17:59:46Z",
+  "actualizado": "2026-12-29T00:43:20Z",
   "elementos": [
+    {
+      "id": "cab2d8dfb607",
+      "fecha": "2026-12-28T18:44:58Z",
+      "titulo": "GTA 6 iba a tener una banda sonora el doble de grande, pero Rockstar optó por eliminar cientos de canciones antes de lanzar el juego",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-iba-tener-una-banda-sonora-doble-grande-pero-rockstar-opto-por-eliminar-cientos-canciones-antes-lanzar-juego_7078485_0.html",
+      "spoiler": false
+    },
     {
       "id": "1151c600c995",
       "fecha": "2026-12-28T17:10:00Z",
@@ -2387,18 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/como-encontrar-pueblo-secreto-los-gnomos-gta-6-conseguir-uno-los-tatuajes-mas-raros-juego_7069368_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "5c142c80aca7",
-      "fecha": "2026-12-06T09:45:00Z",
-      "titulo": "Ya no hay caos gratis en GTA 6: Rockstar explica por qué tus crímenes y violencia ahora tienen consecuencias",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026340007/ya-no-hay-caos-gratis-en-gta-6-rockstar-explica-por-que-tus-crimenes-y-violencia-ahora-tienen-consecuencias/",
       "spoiler": false
     }
   ]
