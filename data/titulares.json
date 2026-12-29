@@ -1,6 +1,30 @@
 {
-  "actualizado": "2026-12-29T15:53:54Z",
+  "actualizado": "2026-12-29T22:18:40Z",
   "elementos": [
+    {
+      "id": "1d93142b18f9",
+      "fecha": "2026-12-29T17:15:21Z",
+      "titulo": "Nuevo récord para GTA 6: ya es el tercer juego con más premios GOTY de la historia, y el segundo por porcentaje de victorias",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/nuevo-record-para-gta-6-ya-es-tercer-juego-con-mas-premios-goty-historia-segundo-por-porcentaje-victorias_7078833_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "5d8740fce3b3",
+      "fecha": "2026-12-29T16:54:52Z",
+      "titulo": "Rockstar llevó el secretismo de GTA VI al extremo para evitar filtraciones, pero alguien acabó metiendo la pata",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236882/rockstar-llevo-el-secretismo-de-gta-vi-al-extremo-para-evitar-filtraciones-pero-alguien-acabo-metien",
+      "spoiler": true
+    },
     {
       "id": "c33a17e6640d",
       "fecha": "2026-12-29T14:36:42Z",
@@ -263,6 +287,18 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-podria-recuperar-uno-grandes-atractivos-gta-5-duenos-rockstar-registran-marca-que-apunta-esa-direccion",
+      "spoiler": false
+    },
+    {
+      "id": "5705736440e1",
+      "fecha": "2026-12-26T20:00:00Z",
+      "titulo": "GTA VI: ¿Qué ocurre si Jason descuida a Lucia?",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236883/gta-vi-que-ocurre-si-jason-descuida-a-lucia",
       "spoiler": false
     },
     {
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026341003/gta-6-provoca-una-caida-historica-de-los-ingresos-de-steam-pese-a-no-haberse-lanzado-todavia-en-pc/",
-      "spoiler": false
-    },
-    {
-      "id": "5fb25c7323be",
-      "fecha": "2026-12-07T07:36:05Z",
-      "titulo": "Donde encontrar a los Turistas desaparecidos de Port Gellhorn en GTA 6",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/guias-y-trucos/donde-encontrar-a-turistas-desaparecidos-port-gellhorn-gta-6",
-      "spoiler": false
-    },
-    {
-      "id": "538061ca3c52",
-      "fecha": "2026-12-07T05:46:19Z",
-      "titulo": "Muchos jugadores han esperado 13 años para jugar a GTA 6 y ahora tienen un problema que el dinero no siempre puede resolver",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/muchos-jugadores-han-esperado-13-anos-para-jugar-a-gta-6-ahora-tienen-problema-que-dinero-no-siempre-puede-resolver",
-      "spoiler": false
-    },
-    {
-      "id": "cf90cf3f53c9",
-      "fecha": "2026-12-06T20:08:59Z",
-      "titulo": "GTA 6, un juego protagonizado por delincuentes, ha dado un respiro a la policía en una ciudad de Estados Unidos: \"Es tremendamente sospechoso\"",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-juego-protagonizado-delincuentes-ha-dado-respiro-a-policia-ciudad-estados-unidos-tremendamente-sospechoso",
       "spoiler": false
     }
   ]
