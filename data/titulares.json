@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-30T15:23:14Z",
+  "actualizado": "2026-12-30T22:18:50Z",
   "elementos": [
+    {
+      "id": "52bb44a2719d",
+      "fecha": "2026-12-30T19:27:56Z",
+      "titulo": "GTA 6 permite liquidar a un personaje clave de la historia, pero muchos jugadores lo han pasado por alto",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/gta-6-permite-liquidar-un-personaje-clave-historia-pero-muchos-jugadores-han-pasado-por-alto_7079292_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "0d893ad21866",
+      "fecha": "2026-12-30T17:45:20Z",
+      "titulo": "Solo GTA 6 ha vendido más que Mecca Chameleon en 2026, una de las grandes sorpresas y éxitos indie de Steam, que ha colocado 22 millones de copias",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/solo-gta-6-ha-vendido-mas-que-mecca-chameleon-2026-una-las-grandes-sorpresas-exitos-indie-steam-que-ha-colocado-22-millones-copias_7079251_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "f20d4a728536",
+      "fecha": "2026-12-30T15:34:00Z",
+      "titulo": "Los fans de GTA 6 sospechan que Rockstar ha empeorado en secreto el sistema de relación de Jason y Lucía",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026364026/los-fans-de-gta-6-sospechan-que-rockstar-ha-empeorado-en-secreto-el-sistema-de-relacion-de-jason-y-lucia/",
+      "spoiler": false
+    },
     {
       "id": "8d3366b51027",
       "fecha": "2026-12-30T14:40:00Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-una-pistola-legendaria-con-silenciador-gta-6-principio-juego_7070803_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "23d8939bd200",
-      "fecha": "2026-12-08T13:33:43Z",
-      "titulo": "Ya disponible la nueva actualización para GTA 6 que mejora varios efectos visuales y el autoguardado, entre otras cosas",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/ya-disponible-nueva-actualizacion-para-gta-6-que-mejora-varios-efectos-visuales-autoguardado-entre-otras-cosas_7070793_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "e452fd2cd504",
-      "fecha": "2026-12-08T12:36:00Z",
-      "titulo": "Rockstar actualiza GTA 6: ¿Cuánto ocupa y qué cambia exactamente en el nuevo parche 930.087.001?",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026342013/rockstar-actualiza-gta-6-cuanto-ocupa-y-que-cambia-exactamente-en-el-nuevo-parche-930087001/",
-      "spoiler": false
-    },
-    {
-      "id": "8e8a216f5cf2",
-      "fecha": "2026-12-08T12:20:00Z",
-      "titulo": "Rockstar mejora la calidad gráfica de GTA 6 con su nueva actualización, pero también ajusta el sistema de guardado. Estos son todos los cambios",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/rockstar-mejora-graficos-gta-6-su-nueva-actualizacion-tambien-ajusta-sistema-guardado-todo-que-tienes-que-saber",
       "spoiler": false
     }
   ]
