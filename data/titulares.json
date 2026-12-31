@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-31T15:33:16Z",
+  "actualizado": "2026-12-31T22:02:38Z",
   "elementos": [
+    {
+      "id": "c473c06f2b12",
+      "fecha": "2026-12-31T18:30:00Z",
+      "titulo": "Una marca real se cuela en GTA 6 sin consentimiento y sus responsables reaccionan: 'Tenemos preguntas'",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2026365022/una-marca-real-se-cuela-en-gta-6-sin-consentimiento-y-sus-responsables-reaccionan-tenemos-preguntas/",
+      "spoiler": false
+    },
+    {
+      "id": "226c1f8a12d0",
+      "fecha": "2026-12-31T17:18:43Z",
+      "titulo": "GTA 6 Standout Vehicles",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236951/gta-6-standout-vehicles",
+      "spoiler": false
+    },
+    {
+      "id": "9a138413a73c",
+      "fecha": "2026-12-31T17:18:43Z",
+      "titulo": "GTA VI podría solucionar uno de los problemas visuales más criticados, y menos mal porque es realmente molesto",
+      "fuente": "IGN España",
+      "fuenteId": "ign-espana",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://es.ign.com/grand-theft-auto-vi/236950/gta-vi-podria-solucionar-uno-de-los-problemas-visuales-mas-criticados-y-menos-mal-porque-es-realment",
+      "spoiler": false
+    },
     {
       "id": "6e01b37e4af6",
       "fecha": "2026-12-31T15:00:00Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026343016/para-sorpresa-de-nadie-google-confirma-que-gta-6-fue-una-de-las-grandes-tendencias-de-2026-en-youtube/",
-      "spoiler": false
-    },
-    {
-      "id": "68895858dc3b",
-      "fecha": "2026-12-09T10:00:00Z",
-      "titulo": "Cómo encontrar el easter egg de Tootsie, la vaca que habla en GTA 6",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/como-encontrar-easter-egg-tootsie-vaca-que-habla-gta-6_7070889_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "41a94773eb88",
-      "fecha": "2026-12-09T09:47:00Z",
-      "titulo": "Google revela los videojuegos más buscados de 2026 y no hay ninguna duda: GTA 6 ostenta el primer puesto global",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026343012/google-revela-los-videojuegos-mas-buscados-de-2026-y-no-hay-ninguna-duda-gta-6-ostenta-el-primer-puesto-global/",
-      "spoiler": false
-    },
-    {
-      "id": "8c6840d2d024",
-      "fecha": "2026-12-09T09:31:00Z",
-      "titulo": "GTA 6 no se vende todavía en China, pero ya es un problema grave para su gobierno. Millones de jugadores piden su boicot",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/grand-theft-auto-vi/noticias/gta-6-no-se-vende-todavia-china-problema-grave-para-su-gobierno",
       "spoiler": false
     }
   ]
