@@ -1,6 +1,30 @@
 {
-  "actualizado": "2027-01-01T15:57:07Z",
+  "actualizado": "2027-01-01T22:23:55Z",
   "elementos": [
+    {
+      "id": "921be0a99789",
+      "fecha": "2027-01-01T17:30:00Z",
+      "titulo": "Jack Black está enganchadísimo a GTA 6 y reconoce que hay algo en el juego de Rockstar que está haciendo muy difícil su gira promocional",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/jack-black-esta-enganchadisimo-gta-6-reconoce-que-hay-algo-juego-rockstar-que-esta-haciendo-muy-dificil-su-gira-promocional_7079522_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "a1ab8fa48302",
+      "fecha": "2027-01-01T16:00:00Z",
+      "titulo": "Cómo resolver el misterio de la brigada antivicio en GTA 6, un guiño que conecta con GTA Vice City",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-resolver-misterio-brigada-antivicio-gta-6-un-guino-que-conecta-con-gta-vice-city_7079527_0.html",
+      "spoiler": false
+    },
     {
       "id": "b589b0c81411",
       "fecha": "2027-01-01T14:00:00Z",
@@ -2376,30 +2400,6 @@
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026343021/una-mujer-crea-una-app-inspirada-en-gta-6-para-que-su-novio-haga-recados-como-si-fueran-misiones-del-juego/",
       "spoiler": true
-    },
-    {
-      "id": "a8d196bbb628",
-      "fecha": "2026-12-09T12:00:00Z",
-      "titulo": "Localización de todos los coches antibalas de GTA 6 y cómo conservarlos",
-      "fuente": "HobbyConsolas",
-      "fuenteId": "hobbyconsolas",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.hobbyconsolas.com/videojuegos/localizacion-todos-los-coches-antibalas-gta-6-como-conservarlos_7070914_0.html",
-      "spoiler": false
-    },
-    {
-      "id": "faeb962a940d",
-      "fecha": "2026-12-09T11:47:25Z",
-      "titulo": "GTA 6 baja de precio y puede que esta sea la oportunidad que estabas esperando",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/compras/236325/gta-6-baja-de-precio-y-puede-que-esta-sea-la-oportunidad-que-estabas-esperando",
-      "spoiler": false
     }
   ]
 }
