@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-12-31T22:02:38Z",
+  "actualizado": "2027-01-01T15:57:07Z",
   "elementos": [
+    {
+      "id": "b589b0c81411",
+      "fecha": "2027-01-01T14:00:00Z",
+      "titulo": "11 localizaciones de GTA 6 que no están indicadas en el mapa y están petadas de dinero fácil, coches, coleccionables y armas únicas",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/11-localizaciones-gta-6-que-no-estan-indicadas-mapa-estan-petadas-dinero-facil-coches-coleccionables-armas-unicas_7078765_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "21824d23f15c",
+      "fecha": "2027-01-01T12:30:00Z",
+      "titulo": "Los mods llegan a GTA 6 con locuras como naves espaciales, el mapa de Los Santos y hasta Katamari Damacy",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/los-mods-llegan-gta-6-con-locuras-como-naves-espaciales-mapa-los-santos-hasta-katamari-damacy_7079315_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "74d1768b6d57",
+      "fecha": "2027-01-01T12:00:00Z",
+      "titulo": "Cómo conseguir la contraseña del portátil del apartamento del capítulo 3 en GTA 6 y que nos permite conseguir gratis un clon rosa del Porsche 911",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-conseguir-contrasena-portatil-apartamento-capitulo-3-gta-6-que-nos-permite-conseguir-gratis-un-clon-rosa-porsche-911_7079326_0.html",
+      "spoiler": false
+    },
     {
       "id": "c473c06f2b12",
       "fecha": "2026-12-31T18:30:00Z",
@@ -2363,42 +2399,6 @@
       "oficial": false,
       "idioma": "es",
       "url": "https://es.ign.com/compras/236325/gta-6-baja-de-precio-y-puede-que-esta-sea-la-oportunidad-que-estabas-esperando",
-      "spoiler": false
-    },
-    {
-      "id": "e5f669292bc7",
-      "fecha": "2026-12-09T11:43:00Z",
-      "titulo": "GTA 6 lidera los premios BAFTA 2027 con 12 candidaturas, seguido de 007 First Light y Star Wars: Galactic Racer",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026343018/gta-6-lidera-los-premios-bafta-2027-con-12-candidaturas-seguido-de-007-first-light-y-star-wars-galactic-racer/",
-      "spoiler": false
-    },
-    {
-      "id": "7c2a519c9299",
-      "fecha": "2026-12-09T11:30:20Z",
-      "titulo": "GTA 6 en PC: todo lo que sabemos hasta ahora",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236257/gta-6-en-pc-todo-lo-que-sabemos-hasta-ahora",
-      "spoiler": false
-    },
-    {
-      "id": "50c5544c55e8",
-      "fecha": "2026-12-09T10:47:00Z",
-      "titulo": "Para sorpresa de nadie, Google confirma que GTA 6 fue una de las grandes tendencias de 2026 en YouTube",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026343016/para-sorpresa-de-nadie-google-confirma-que-gta-6-fue-una-de-las-grandes-tendencias-de-2026-en-youtube/",
       "spoiler": false
     }
   ]
