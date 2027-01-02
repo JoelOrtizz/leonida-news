@@ -1,6 +1,54 @@
 {
-  "actualizado": "2027-01-01T22:23:55Z",
+  "actualizado": "2027-01-02T14:42:51Z",
   "elementos": [
+    {
+      "id": "ee85b7a580e3",
+      "fecha": "2027-01-02T11:30:00Z",
+      "titulo": "El actor de Kordell en GTA 6 matiza sus palabras sobre los videojuegos y aclara que hablaba de él, sin faltarle el respeto a nadie",
+      "fuente": "HobbyConsolas",
+      "fuenteId": "hobbyconsolas",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://www.hobbyconsolas.com/videojuegos/actor-kordell-gta-6-matiza-sus-palabras-sobre-los-videojuegos-aclara-que-hablaba-sin-faltarle-respeto-nadie_7079722_0.html",
+      "spoiler": false
+    },
+    {
+      "id": "e6097a836771",
+      "fecha": "2027-01-02T10:45:00Z",
+      "titulo": "Los fans de GTA 6 reclaman el regreso de un peinado único de Lucía del Capítulo 2 que desaparece del juego",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2027002008/los-fans-de-gta-6-reclaman-el-regreso-de-un-peinado-unico-de-lucia-del-capitulo-2-que-desaparece-del-juego/",
+      "spoiler": false
+    },
+    {
+      "id": "f4bb25560d01",
+      "fecha": "2027-01-02T09:45:00Z",
+      "titulo": "¿Cuántos jugadores han terminado ya la historia de GTA 6? Los datos de trofeos y logros revelan la sorpresa",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2027002004/cuantos-jugadores-han-terminado-ya-la-historia-de-gta-6-los-datos-de-trofeos-y-logros-revelan-la-sorpresa/",
+      "spoiler": false
+    },
+    {
+      "id": "485c67dd6d8d",
+      "fecha": "2027-01-02T08:15:00Z",
+      "titulo": "Crean un 'Pokémon GO' basado en GTA 6 para escanear coches reales y ya superan los 9550 millones de euros",
+      "fuente": "Vandal",
+      "fuenteId": "vandal",
+      "tipo": "prensa",
+      "oficial": false,
+      "idioma": "es",
+      "url": "https://vandal.elespanol.com/noticia/2027002001/crean-un-pokemon-go-basado-en-gta-6-para-escanear-coches-reales-y-ya-superan-los-9550-millones-de-euros/",
+      "spoiler": false
+    },
     {
       "id": "921be0a99789",
       "fecha": "2027-01-01T17:30:00Z",
@@ -2352,54 +2400,6 @@
       "idioma": "es",
       "url": "https://vandal.elespanol.com/noticia/2026343028/gta-6-para-pc-en-the-game-awards-un-extrano-movimiento-de-rockstar-en-steam-dispara-los-rumores/",
       "spoiler": false
-    },
-    {
-      "id": "427e55d3891c",
-      "fecha": "2026-12-09T17:01:00Z",
-      "titulo": "PEAK ya tiene edición en formato físico para PS5 y Meridiem aprovecha para lanzar un dardo a Rockstar y GTA 6",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026343031/peak-ya-tiene-edicion-en-formato-fisico-para-ps5-y-meridiem-aprovecha-para-lanzar-un-dardo-a-rockstar-y-gta-6/",
-      "spoiler": false
-    },
-    {
-      "id": "9707f6bd3eeb",
-      "fecha": "2026-12-09T15:03:20Z",
-      "titulo": "Los fans de GTA 6 descubren un mensaje inquietante y enigmático oculto en una nueva canción",
-      "fuente": "IGN España",
-      "fuenteId": "ign-espana",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://es.ign.com/grand-theft-auto-vi/236314/los-fans-de-gta-6-descubren-un-mensaje-inquietante-y-enigmatico-oculto-en-una-nueva-cancion",
-      "spoiler": false
-    },
-    {
-      "id": "b06573084a13",
-      "fecha": "2026-12-09T14:46:56Z",
-      "titulo": "Ha creado uno de los mejores RPG de mundo abierto de la historia, y aún así se rinde ante GTA 6: \"Es simplemente alucinante, para ser honesto\"",
-      "fuente": "3DJuegos",
-      "fuenteId": "3djuegos",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://www.3djuegos.com/juegos/kingdom-come-deliverance-2/noticias/ha-creado-uno-mejores-rpg-mundo-abierto-historia-asi-se-rinde-gta-6-simplemente-alucinante-para-ser-honesto",
-      "spoiler": false
-    },
-    {
-      "id": "81429ba1a42f",
-      "fecha": "2026-12-09T12:58:00Z",
-      "titulo": "Una mujer crea una app inspirada en GTA 6 para que su novio haga recados como si fueran misiones del juego",
-      "fuente": "Vandal",
-      "fuenteId": "vandal",
-      "tipo": "prensa",
-      "oficial": false,
-      "idioma": "es",
-      "url": "https://vandal.elespanol.com/noticia/2026343021/una-mujer-crea-una-app-inspirada-en-gta-6-para-que-su-novio-haga-recados-como-si-fueran-misiones-del-juego/",
-      "spoiler": true
     }
   ]
 }
